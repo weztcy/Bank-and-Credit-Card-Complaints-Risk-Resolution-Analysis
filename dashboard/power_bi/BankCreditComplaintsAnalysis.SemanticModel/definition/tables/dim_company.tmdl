@@ -1,0 +1,67 @@
+table dim_company
+	lineageTag: 86efb1de-b677-4c16-be6c-390be5fa7c05
+
+	column company
+		dataType: string
+		lineageTag: 940c10fc-8944-43a2-8885-458dd58eed6c
+		summarizeBy: none
+		sourceColumn: company
+
+	column total_complaints
+		dataType: int64
+		formatString: #,0
+		lineageTag: 37dacfff-902e-4356-bf35-656b597d7400
+		summarizeBy: none
+		sourceColumn: total_complaints
+
+	column bank_complaints
+		dataType: int64
+		formatString: #,0
+		lineageTag: 2db28722-5427-4bc3-9deb-d8f912fafb85
+		summarizeBy: none
+		sourceColumn: bank_complaints
+
+	column cc_complaints
+		dataType: int64
+		formatString: #,0
+		lineageTag: 01cf6059-4576-41dd-8096-967bbf4bb41f
+		summarizeBy: none
+		sourceColumn: cc_complaints
+
+	column company_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: a753a2f7-25d2-4268-803d-a5908d67eca5
+		summarizeBy: none
+		sourceColumn: company_rank
+
+	column company_key
+		dataType: int64
+		isKey
+		formatString: 0
+		lineageTag: 2910fbc8-e27b-4f20-b162-a513819bd3e8
+		summarizeBy: none
+		sourceColumn: company_key
+
+	column company_tier
+		dataType: string
+		lineageTag: 327e0114-1a9f-469b-9a7c-2ff9ef484176
+		summarizeBy: none
+		sourceColumn: company_tier
+
+	column company_display_top15
+		dataType: string
+		lineageTag: 665461f5-17f2-4463-8092-f066af17d3c6
+		summarizeBy: none
+		sourceColumn: company_display_top15
+
+	partition dim_company = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("c:\Users\Dimas\Documents\Business_Intelligence_Datasets\03. Power BI\14_bank-and-credit-card-complaints\dataset\star_schema\dim_company.csv"), [Delimiter=",", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{"company", type text}, {"total_complaints", Int64.Type}, {"bank_complaints", Int64.Type}, {"cc_complaints", Int64.Type}, {"company_rank", Int64.Type}, {"company_key", Int64.Type}, {"company_tier", type text}, {"company_display_top15", type text}}, "en-US")
+				in
+				    ChangedTypes
+

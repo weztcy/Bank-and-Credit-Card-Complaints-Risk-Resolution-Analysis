@@ -1,0 +1,23 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["fact_complaints","dim_date","dim_company","dim_issue","dim_geography","_Measures"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table fact_complaints
+ref table dim_date
+ref table dim_company
+ref table dim_issue
+ref table dim_geography
+ref table _Measures
+
+ref cultureInfo en-US
+

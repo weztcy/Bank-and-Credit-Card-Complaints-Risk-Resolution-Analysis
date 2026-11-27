@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "BankCreditComplaintsAnalysis"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "071738dc-536f-4a32-b49a-e9407d782619"
+  }
+}

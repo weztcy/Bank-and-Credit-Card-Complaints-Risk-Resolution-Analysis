@@ -1,0 +1,91 @@
+table dim_date
+	lineageTag: c9248f5e-eb8b-4533-adf6-0cc30c4bdb9d
+
+	column date_key
+		dataType: string
+		isKey
+		lineageTag: e075377a-1dfd-496f-b461-e48d3d5b22ae
+		summarizeBy: none
+		sourceColumn: date_key
+
+	column date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: fdd68208-7b63-4f24-bbaa-e981e4119752
+		summarizeBy: none
+		sourceColumn: date
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: 29f1dc93-6ef7-42cb-918c-38ee44aa5705
+		summarizeBy: none
+		sourceColumn: year
+
+	column quarter
+		dataType: string
+		lineageTag: 7ed196df-3d98-4e1d-be28-979df2d195e7
+		summarizeBy: none
+		sourceColumn: quarter
+
+	column year_quarter
+		dataType: string
+		lineageTag: 688ffd64-1cd9-4891-b954-72d7ca47550a
+		summarizeBy: none
+		sourceColumn: year_quarter
+
+	column month_num
+		dataType: int64
+		formatString: 0
+		lineageTag: 1cff6754-6c8f-4999-9fe4-ee3be8b49ece
+		summarizeBy: none
+		sourceColumn: month_num
+
+	column month_name
+		dataType: string
+		lineageTag: 16aa5725-ad58-476c-9e4a-67666c0e242b
+		summarizeBy: none
+		sourceColumn: month_name
+		sortByColumn: month_num
+
+	column year_month
+		dataType: string
+		lineageTag: 6e96bff3-eb97-4c04-ba73-f30a0266011e
+		summarizeBy: none
+		sourceColumn: year_month
+
+	column month_start
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 1147df12-80ae-4c4e-a501-063eb87fb34e
+		summarizeBy: none
+		sourceColumn: month_start
+
+	column day_of_week
+		dataType: string
+		lineageTag: 05e5ecd5-f899-463c-a059-14705afc7daf
+		summarizeBy: none
+		sourceColumn: day_of_week
+
+	column is_weekend
+		dataType: boolean
+		lineageTag: 74e7765a-01a3-40a4-a88e-0c9cdeb59f0b
+		summarizeBy: none
+		sourceColumn: is_weekend
+
+	column is_full_year
+		dataType: boolean
+		lineageTag: 837c7ff5-33da-40a3-b3f2-18b5d5bed874
+		summarizeBy: none
+		sourceColumn: is_full_year
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("c:\Users\Dimas\Documents\Business_Intelligence_Datasets\03. Power BI\14_bank-and-credit-card-complaints\dataset\star_schema\dim_date.csv"), [Delimiter=",", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{"date_key", type text}, {"date", type date}, {"year", Int64.Type}, {"quarter", type text}, {"year_quarter", type text}, {"month_num", Int64.Type}, {"month_name", type text}, {"year_month", type text}, {"month_start", type date}, {"day_of_week", type text}, {"is_weekend", type logical}, {"is_full_year", type logical}}, "en-US")
+				in
+				    ChangedTypes
+

@@ -1,0 +1,666 @@
+company,total_complaints,bank_complaints,cc_complaints,company_rank,company_key,company_tier,company_display_top15
+Bank of America,22674,13679,8995,1,1,Top 5 Institutions,Bank of America
+Citibank,20945,4384,16561,2,2,Top 5 Institutions,Citibank
+JPMorgan Chase & Co.,19872,9669,10203,3,3,Top 5 Institutions,JPMorgan Chase & Co.
+Wells Fargo & Company,17112,13143,3969,4,4,Top 5 Institutions,Wells Fargo & Company
+Capital One,15151,2411,12740,5,5,Top 5 Institutions,Capital One
+Synchrony Financial,9369,732,8637,6,6,Top 6-15 Institutions,Synchrony Financial
+Amex,7027,438,6589,7,7,Top 6-15 Institutions,Amex
+U.S. Bancorp,6084,3673,2411,8,8,Top 6-15 Institutions,U.S. Bancorp
+Discover,4673,480,4193,9,9,Top 6-15 Institutions,Discover
+TD Bank US Holding Company,4302,3027,1275,10,10,Top 6-15 Institutions,TD Bank US Holding Company
+PNC Bank N.A.,3910,3423,487,11,11,Top 6-15 Institutions,PNC Bank N.A.
+Barclays PLC,3537,129,3408,12,12,Top 6-15 Institutions,Barclays PLC
+"SunTrust Banks, Inc.",2743,2521,222,13,13,Top 6-15 Institutions,"SunTrust Banks, Inc."
+USAA Savings,2291,1402,889,14,14,Top 6-15 Institutions,USAA Savings
+"Citizens Financial Group, Inc.",2224,2002,222,15,15,Top 6-15 Institutions,"Citizens Financial Group, Inc."
+Regions Financial Corporation,2033,1843,190,16,16,Other Institutions (650),Institusi Lainnya
+Fifth Third Financial Corporation,1883,1493,390,17,17,Other Institutions (650),Institusi Lainnya
+BB&T Financial,1791,1653,138,18,18,Other Institutions (650),Institusi Lainnya
+HSBC North America Holdings Inc.,1653,989,664,19,19,Other Institutions (650),Institusi Lainnya
+Santander Bank US,1532,1429,103,20,20,Other Institutions (650),Institusi Lainnya
+"PayPal Holdings, Inc.",1461,791,670,21,21,Other Institutions (650),Institusi Lainnya
+Navy FCU,1342,965,377,22,22,Other Institutions (650),Institusi Lainnya
+BBVA Compass,1084,928,156,23,23,Other Institutions (650),Institusi Lainnya
+M&T Bank Corporation,1050,991,59,24,24,Other Institutions (650),Institusi Lainnya
+KeyCorp,1042,922,120,25,25,Other Institutions (650),Institusi Lainnya
+TCF National Bank,895,882,13,26,26,Other Institutions (650),Institusi Lainnya
+Comerica,833,725,108,27,27,Other Institutions (650),Institusi Lainnya
+The Huntington National Bank,816,778,38,28,28,Other Institutions (650),Institusi Lainnya
+Ally Financial Inc.,791,773,18,29,29,Other Institutions (650),Institusi Lainnya
+First National Bank of Omaha,664,98,566,30,30,Other Institutions (650),Institusi Lainnya
+Bank of the West,493,448,45,31,31,Other Institutions (650),Institusi Lainnya
+BMO Harris,455,359,96,32,32,Other Institutions (650),Institusi Lainnya
+Union Bank,397,380,17,33,33,Other Institutions (650),Institusi Lainnya
+Alliance Data Card Services,359,27,332,34,34,Other Institutions (650),Institusi Lainnya
+First Niagara Bank,357,293,64,35,35,Other Institutions (650),Institusi Lainnya
+Pentagon FCU,323,164,159,36,36,Other Institutions (650),Institusi Lainnya
+Synovus Bank,246,97,149,37,37,Other Institutions (650),Institusi Lainnya
+People's United Bank,241,230,11,38,38,Other Institutions (650),Institusi Lainnya
+"Continental Finance Company, LLC",235,5,230,39,39,Other Institutions (650),Institusi Lainnya
+"Fidelity National Information Services, Inc. (FNIS)",235,233,2,40,40,Other Institutions (650),Institusi Lainnya
+FirstMerit Bank,234,217,17,41,41,Other Institutions (650),Institusi Lainnya
+Webster Bank,230,223,7,42,42,Other Institutions (650),Institusi Lainnya
+Banco Popular de Puerto Rico,216,168,48,43,43,Other Institutions (650),Institusi Lainnya
+First Data Corporation,209,181,28,44,44,Other Institutions (650),Institusi Lainnya
+State Farm Bank,198,86,112,45,45,Other Institutions (650),Institusi Lainnya
+Banco Popular North America,195,179,16,46,46,Other Institutions (650),Institusi Lainnya
+Encore Capital Group,193,18,175,47,47,Other Institutions (650),Institusi Lainnya
+Scottrade Bank,190,190,0,48,48,Other Institutions (650),Institusi Lainnya
+Zions Bancorporation,184,167,17,49,49,Other Institutions (650),Institusi Lainnya
+New York Community Bank,181,178,3,50,50,Other Institutions (650),Institusi Lainnya
+Commerce Bank,177,126,51,51,51,Other Institutions (650),Institusi Lainnya
+"NetSpend Corporation,  a TSYS Company",174,140,34,52,52,Other Institutions (650),Institusi Lainnya
+BNY Mellon,171,165,6,53,53,Other Institutions (650),Institusi Lainnya
+"First Citizens BancShares, Inc.",162,144,18,54,54,Other Institutions (650),Institusi Lainnya
+"Empowerment Ventures, LLC",153,146,7,55,55,Other Institutions (650),Institusi Lainnya
+First Tennessee Bank,150,133,17,56,56,Other Institutions (650),Institusi Lainnya
+Sterling Jewelers Inc.,143,3,140,57,57,Other Institutions (650),Institusi Lainnya
+Associated Bank,141,136,5,58,58,Other Institutions (650),Institusi Lainnya
+BOK Financial Corp,135,130,5,59,59,Other Institutions (650),Institusi Lainnya
+CIT Bank National Association,134,133,1,60,60,Other Institutions (650),Institusi Lainnya
+Arvest Bank,123,114,9,61,61,Other Institutions (650),Institusi Lainnya
+Astoria Bank,117,116,1,62,62,Other Institutions (650),Institusi Lainnya
+UMB Bank,116,82,34,63,63,Other Institutions (650),Institusi Lainnya
+"Portfolio Recovery Associates, Inc.",108,8,100,64,64,Other Institutions (650),Institusi Lainnya
+Army and Air Force Exchange Service,106,5,101,65,65,Other Institutions (650),Institusi Lainnya
+Valley National Bank,104,104,0,66,66,Other Institutions (650),Institusi Lainnya
+FirstBank of Puerto Rico,104,80,24,67,67,Other Institutions (650),Institusi Lainnya
+Charles Schwab Bank,93,89,4,68,68,Other Institutions (650),Institusi Lainnya
+First National Bank of Pennsylvania,87,87,0,69,69,Other Institutions (650),Institusi Lainnya
+Whitney Bank,85,81,4,70,70,Other Institutions (650),Institusi Lainnya
+Flagstar Bank,84,83,1,71,71,Other Institutions (650),Institusi Lainnya
+Resurgent Capital Services L.P.,81,13,68,72,72,Other Institutions (650),Institusi Lainnya
+E*Trade Bank,77,71,6,73,73,Other Institutions (650),Institusi Lainnya
+State Employee's Credit Union,72,68,4,74,74,Other Institutions (650),Institusi Lainnya
+Experian,71,21,50,75,75,Other Institutions (650),Institusi Lainnya
+Umpqua Holdings Corporation,71,69,2,76,76,Other Institutions (650),Institusi Lainnya
+Bank of Hawaii,71,67,4,77,77,Other Institutions (650),Institusi Lainnya
+BancorpSouth Bank,71,63,8,78,78,Other Institutions (650),Institusi Lainnya
+"Colony Brands, Inc.",70,4,66,79,79,Other Institutions (650),Institusi Lainnya
+IBERIABANK,70,55,15,80,80,Other Institutions (650),Institusi Lainnya
+Ocwen,68,62,6,81,81,Other Institutions (650),Institusi Lainnya
+FirstBank,67,63,4,82,82,Other Institutions (650),Institusi Lainnya
+Banco Santander Puerto Rico,66,44,22,83,83,Other Institutions (650),Institusi Lainnya
+Santander Consumer USA Holdings Inc,65,54,11,84,84,Other Institutions (650),Institusi Lainnya
+Atlanticus Services Corporation,60,1,59,85,85,Other Institutions (650),Institusi Lainnya
+Equifax,60,14,46,86,86,Other Institutions (650),Institusi Lainnya
+"OneMain Financial Holdings, LLC",57,40,17,87,87,Other Institutions (650),Institusi Lainnya
+Rabobank,56,54,2,88,88,Other Institutions (650),Institusi Lainnya
+East West Bank,54,52,2,89,89,Other Institutions (650),Institusi Lainnya
+EverBank,52,50,2,90,90,Other Institutions (650),Institusi Lainnya
+First Hawaiian Bank,50,40,10,91,91,Other Institutions (650),Institusi Lainnya
+Morgan Stanley,49,46,3,92,92,Other Institutions (650),Institusi Lainnya
+The Western Union Company,45,41,4,93,93,Other Institutions (650),Institusi Lainnya
+Washington Federal,44,44,0,94,94,Other Institutions (650),Institusi Lainnya
+Goldman Sachs Bank USA,44,43,1,95,95,Other Institutions (650),Institusi Lainnya
+Boeing Employees' Credit Union,43,31,12,96,96,Other Institutions (650),Institusi Lainnya
+BankUnited,43,43,0,97,97,Other Institutions (650),Institusi Lainnya
+"Expert Global Solutions, Inc.",39,10,29,98,98,Other Institutions (650),Institusi Lainnya
+Investors Bank,38,37,1,99,99,Other Institutions (650),Institusi Lainnya
+"Apple Financial Holdings, Inc",38,38,0,100,100,Other Institutions (650),Institusi Lainnya
+Frost Bank,38,37,1,101,101,Other Institutions (650),Institusi Lainnya
+"IMC Capital, LLC",38,0,38,102,102,Other Institutions (650),Institusi Lainnya
+UBS Bank,38,32,6,103,103,Other Institutions (650),Institusi Lainnya
+Old National Bank,36,36,0,104,104,Other Institutions (650),Institusi Lainnya
+"Prosperity Bancshares, Inc",35,33,2,105,105,Other Institutions (650),Institusi Lainnya
+Trustmark Corporation,35,32,3,106,106,Other Institutions (650),Institusi Lainnya
+The Northern Trust Company,34,34,0,107,107,Other Institutions (650),Institusi Lainnya
+"Early Warning Services, LLC",34,34,0,108,108,Other Institutions (650),Institusi Lainnya
+Ditech Financial LLC,32,32,0,109,109,Other Institutions (650),Institusi Lainnya
+"TransUnion Intermediate Holdings, Inc.",32,12,20,110,110,Other Institutions (650),Institusi Lainnya
+"Cavalry Investments, LLC",31,1,30,111,111,Other Institutions (650),Institusi Lainnya
+First Republic Bank,30,30,0,112,112,Other Institutions (650),Institusi Lainnya
+City National Bank,29,27,2,113,113,Other Institutions (650),Institusi Lainnya
+Nationstar Mortgage,28,28,0,114,114,Other Institutions (650),Institusi Lainnya
+Google Inc.,27,25,2,115,115,Other Institutions (650),Institusi Lainnya
+"MB Financial, INC",23,20,3,116,116,Other Institutions (650),Institusi Lainnya
+JPay Inc.,23,23,0,117,117,Other Institutions (650),Institusi Lainnya
+OCC,20,13,7,118,118,Other Institutions (650),Institusi Lainnya
+CoreLogic,20,15,5,119,119,Other Institutions (650),Institusi Lainnya
+SquareTwo Financial Corporation,19,5,14,120,120,Other Institutions (650),Institusi Lainnya
+Deutsche Bank,18,15,3,121,121,Other Institutions (650),Institusi Lainnya
+"Total Card, Inc.",18,0,18,122,122,Other Institutions (650),Institusi Lainnya
+"Convergent Resources, Inc.",17,8,9,123,123,Other Institutions (650),Institusi Lainnya
+"GreenSky Trade Credit, LLC",17,4,13,124,124,Other Institutions (650),Institusi Lainnya
+Third Federal Savings & Loan,16,16,0,125,125,Other Institutions (650),Institusi Lainnya
+GM Financial,16,14,2,126,126,Other Institutions (650),Institusi Lainnya
+Blackhawk Network Holdings Inc.,15,11,4,127,127,Other Institutions (650),Institusi Lainnya
+"Conn's, Inc.",15,1,14,128,128,Other Institutions (650),Institusi Lainnya
+Sallie Mae,15,14,1,129,129,Other Institutions (650),Institusi Lainnya
+SchoolsFirst Federal Credit Union,15,9,6,130,130,Other Institutions (650),Institusi Lainnya
+"Navient Solutions, LLC.",15,15,0,131,131,Other Institutions (650),Institusi Lainnya
+"First Midwest Bancorp, Inc.",14,13,1,132,132,Other Institutions (650),Institusi Lainnya
+"Xerox State & Local Solutions, Inc.",14,13,1,133,133,Other Institutions (650),Institusi Lainnya
+"Nationwide Biweekly Administration, Inc",13,13,0,134,134,Other Institutions (650),Institusi Lainnya
+"CL Holdings, LLC",13,2,11,135,135,Other Institutions (650),Institusi Lainnya
+"Northland Group, Inc.",12,2,10,136,136,Other Institutions (650),Institusi Lainnya
+MoneyGram,12,10,2,137,137,Other Institutions (650),Institusi Lainnya
+State Street Bank,12,12,0,138,138,Other Institutions (650),Institusi Lainnya
+"Financial Credit Service, Inc.",11,1,10,139,139,Other Institutions (650),Institusi Lainnya
+"Dynamic Recovery Solutions, LLC",11,3,8,140,140,Other Institutions (650),Institusi Lainnya
+ACE Cash Express Inc.,11,10,1,141,141,Other Institutions (650),Institusi Lainnya
+Specialized Loan Servicing LLC,10,10,0,142,142,Other Institutions (650),Institusi Lainnya
+"URS Holding, LLC",10,1,9,143,143,Other Institutions (650),Institusi Lainnya
+Allied Interstate LLC,10,3,7,144,144,Other Institutions (650),Institusi Lainnya
+ERC,10,5,5,145,145,Other Institutions (650),Institusi Lainnya
+Quicken Loans,10,5,5,146,146,Other Institutions (650),Institusi Lainnya
+"Fidelity National Financial, Inc",10,10,0,147,147,Other Institutions (650),Institusi Lainnya
+"Select Portfolio Servicing, Inc",10,10,0,148,148,Other Institutions (650),Institusi Lainnya
+"Weltman, Weinberg & Reis",9,0,9,149,149,Other Institutions (650),Institusi Lainnya
+"Pressler & Pressler, LLP",9,2,7,150,150,Other Institutions (650),Institusi Lainnya
+"Enova International, Inc.",9,6,3,151,151,Other Institutions (650),Institusi Lainnya
+"Risecredit, LLC",9,6,3,152,152,Other Institutions (650),Institusi Lainnya
+"First National Collection Bureau, Inc.",9,1,8,153,153,Other Institutions (650),Institusi Lainnya
+Credit Plus Inc,9,5,4,154,154,Other Institutions (650),Institusi Lainnya
+LexisNexis,9,7,2,155,155,Other Institutions (650),Institusi Lainnya
+"JH Portfolio Debt Equities, LLC",9,0,9,156,156,Other Institutions (650),Institusi Lainnya
+Toyota Motor Credit Corporation,8,4,4,157,157,Other Institutions (650),Institusi Lainnya
+"Seterus, Inc.",8,7,1,158,158,Other Institutions (650),Institusi Lainnya
+"Automatic Data Processing, Inc.",8,7,1,159,159,Other Institutions (650),Institusi Lainnya
+"Echelon Financial, Inc.",8,5,3,160,160,Other Institutions (650),Institusi Lainnya
+Global Client Solutions,8,5,3,161,161,Other Institutions (650),Institusi Lainnya
+"CashCall, Inc.",8,8,0,162,162,Other Institutions (650),Institusi Lainnya
+"Jim Bottin Enterprises, Inc",8,5,3,163,163,Other Institutions (650),Institusi Lainnya
+Cathay Bank,7,7,0,164,164,Other Institutions (650),Institusi Lainnya
+"Capital Management Services, LP",7,1,6,165,165,Other Institutions (650),Institusi Lainnya
+Tidewater Finance Company,7,2,5,166,166,Other Institutions (650),Institusi Lainnya
+PACIFIC WESTERN BANK,7,7,0,167,167,Other Institutions (650),Institusi Lainnya
+RJM Acquisitions LLC (Closed),7,6,1,168,168,Other Institutions (650),Institusi Lainnya
+"Frederick J. Hanna & Associates, P.C. (closed)",7,1,6,169,169,Other Institutions (650),Institusi Lainnya
+Ford Motor Credit Company,7,6,1,170,170,Other Institutions (650),Institusi Lainnya
+Credit Card Receivables Fund Incorporated,7,1,6,171,171,Other Institutions (650),Institusi Lainnya
+GC Services Limited Partnership,7,2,5,172,172,Other Institutions (650),Institusi Lainnya
+FDIC,7,3,4,173,173,Other Institutions (650),Institusi Lainnya
+Delbert Services,7,6,1,174,174,Other Institutions (650),Institusi Lainnya
+AES/PHEAA,6,5,1,175,175,Other Institutions (650),Institusi Lainnya
+Western Alliance Bancorporation,6,4,2,176,176,Other Institutions (650),Institusi Lainnya
+Xoom,6,5,1,177,177,Other Institutions (650),Institusi Lainnya
+Signature Bank (NY),6,5,1,178,178,Other Institutions (650),Institusi Lainnya
+Heartland Payment Systems,6,3,3,179,179,Other Institutions (650),Institusi Lainnya
+"PennyMac Loan Services, LLC",6,6,0,180,180,Other Institutions (650),Institusi Lainnya
+First Advantage Corporation,6,6,0,181,181,Other Institutions (650),Institusi Lainnya
+CNG Financial Corporation,6,5,1,182,182,Other Institutions (650),Institusi Lainnya
+"Ingo Money, Inc.",6,6,0,183,183,Other Institutions (650),Institusi Lainnya
+"Marlette Funding, LLC",6,1,5,184,184,Other Institutions (650),Institusi Lainnya
+Chemical Financial Corporation,5,5,0,185,185,Other Institutions (650),Institusi Lainnya
+Bank of China USA,5,4,1,186,186,Other Institutions (650),Institusi Lainnya
+Transworld Systems Inc.,5,1,4,187,187,Other Institutions (650),Institusi Lainnya
+"Bayview Loan Servicing, LLC",5,5,0,188,188,Other Institutions (650),Institusi Lainnya
+Factual Data,5,5,0,189,189,Other Institutions (650),Institusi Lainnya
+Lending Club Corporation,5,3,2,190,190,Other Institutions (650),Institusi Lainnya
+"Community Choice Financial, Inc.",5,5,0,191,191,Other Institutions (650),Institusi Lainnya
+Innovis,5,4,1,192,192,Other Institutions (650),Institusi Lainnya
+"Machol & Johannes, LLC",5,1,4,193,193,Other Institutions (650),Institusi Lainnya
+AllianceOne Recievables Management,5,2,3,194,194,Other Institutions (650),Institusi Lainnya
+Regional Management Corp.,4,3,1,195,195,Other Institutions (650),Institusi Lainnya
+BMW Financial Services,4,4,0,196,196,Other Institutions (650),Institusi Lainnya
+Radius Global Solutions LLC,4,0,4,197,197,Other Institutions (650),Institusi Lainnya
+FMS Inc.,4,0,4,198,198,Other Institutions (650),Institusi Lainnya
+Alpha Recovery Corp,4,0,4,199,199,Other Institutions (650),Institusi Lainnya
+"Altisource Portfolio Solutions, S.à r.l.",4,1,3,200,200,Other Institutions (650),Institusi Lainnya
+"Servis One, Inc.",4,4,0,201,201,Other Institutions (650),Institusi Lainnya
+Speedy Cash Holdings,4,3,1,202,202,Other Institutions (650),Institusi Lainnya
+Affiliates Management Company,4,1,3,203,203,Other Institutions (650),Institusi Lainnya
+The PrivateBank and Trust Company,4,4,0,204,204,Other Institutions (650),Institusi Lainnya
+"Duvera Billing Services, LLC",4,2,2,205,205,Other Institutions (650),Institusi Lainnya
+"Blitt and Gaines, P.C.",4,0,4,206,206,Other Institutions (650),Institusi Lainnya
+"Law Office of Michael J. Scott, PC",4,1,3,207,207,Other Institutions (650),Institusi Lainnya
+"MNE Services, Inc",4,4,0,208,208,Other Institutions (650),Institusi Lainnya
+Clarity Services,4,4,0,209,209,Other Institutions (650),Institusi Lainnya
+PHH Mortgage,4,4,0,210,210,Other Institutions (650),Institusi Lainnya
+OpenRoad Lending,4,2,2,211,211,Other Institutions (650),Institusi Lainnya
+Receivables Performance Management LLC,4,3,1,212,212,Other Institutions (650),Institusi Lainnya
+Credit Acceptance Corporation,4,3,1,213,213,Other Institutions (650),Institusi Lainnya
+First American Financial Corporation,4,4,0,214,214,Other Institutions (650),Institusi Lainnya
+"Praxis Financial Solutions, Incorporated",4,0,4,215,215,Other Institutions (650),Institusi Lainnya
+"Blatt, Hasenmiller, Leibsker & Moore, LLC",3,0,3,216,216,Other Institutions (650),Institusi Lainnya
+Ria Financial,3,3,0,217,217,Other Institutions (650),Institusi Lainnya
+Oportun Financial Corporation,3,3,0,218,218,Other Institutions (650),Institusi Lainnya
+"Glasser and Glasser, PLC",3,0,3,219,219,Other Institutions (650),Institusi Lainnya
+Forster & Garbus LLP,3,1,2,220,220,Other Institutions (650),Institusi Lainnya
+"Platinum Holdings Group, LLC",3,1,2,221,221,Other Institutions (650),Institusi Lainnya
+"World Recovery Service, LLC",3,2,1,222,222,Other Institutions (650),Institusi Lainnya
+"ZENCO COLLECTION, LLC",3,0,3,223,223,Other Institutions (650),Institusi Lainnya
+"Fenton & McGarvey Law Firm, P.S.C.",3,0,3,224,224,Other Institutions (650),Institusi Lainnya
+"ECMC Group, Inc.",3,3,0,225,225,Other Institutions (650),Institusi Lainnya
+American Honda Finance Corporation,3,3,0,226,226,Other Institutions (650),Institusi Lainnya
+SVB Financial Group,3,3,0,227,227,Other Institutions (650),Institusi Lainnya
+"Sacor Financial, Inc",3,0,3,228,228,Other Institutions (650),Institusi Lainnya
+Second Round Limited Partnership,3,0,3,229,229,Other Institutions (650),Institusi Lainnya
+"Troy Capital, LLC",3,2,1,230,230,Other Institutions (650),Institusi Lainnya
+"D&A Services, LLC",3,0,3,231,231,Other Institutions (650),Institusi Lainnya
+"Suttell, Hammer & White, P.S",3,0,3,232,232,Other Institutions (650),Institusi Lainnya
+Tate and Kirlin Assoc,3,0,3,233,233,Other Institutions (650),Institusi Lainnya
+"CrossCheck, Inc.",3,3,0,234,234,Other Institutions (650),Institusi Lainnya
+Hyundai Capital America,3,3,0,235,235,Other Institutions (650),Institusi Lainnya
+"HireRight Solutions, Inc.",3,3,0,236,236,Other Institutions (650),Institusi Lainnya
+Nissan Motor Acceptance Corporation,3,3,0,237,237,Other Institutions (650),Institusi Lainnya
+"Pinnacle Credit Services, LLC",3,2,1,238,238,Other Institutions (650),Institusi Lainnya
+"Phillips & Cohen Associates, Ltd.",3,0,3,239,239,Other Institutions (650),Institusi Lainnya
+BFS Capital Inc.,3,3,0,240,240,Other Institutions (650),Institusi Lainnya
+"Client Services, Inc.",3,0,3,241,241,Other Institutions (650),Institusi Lainnya
+"Global Payments Check Services, Inc.",3,3,0,242,242,Other Institutions (650),Institusi Lainnya
+Global Credit & Collection Corporation,3,0,3,243,243,Other Institutions (650),Institusi Lainnya
+MidFirst Bank,3,3,0,244,244,Other Institutions (650),Institusi Lainnya
+"Investment Retrievers, Inc.",3,0,3,245,245,Other Institutions (650),Institusi Lainnya
+LHR Inc.,3,0,3,246,246,Other Institutions (650),Institusi Lainnya
+Loan Care,3,3,0,247,247,Other Institutions (650),Institusi Lainnya
+"ARS National Services, Inc.",3,0,3,248,248,Other Institutions (650),Institusi Lainnya
+World Acceptance Corporation,3,2,1,249,249,Other Institutions (650),Institusi Lainnya
+"LTD Financial Services, L.P.",3,0,3,250,250,Other Institutions (650),Institusi Lainnya
+"Law Offices Howard Lee Schiff, P.C.",3,0,3,251,251,Other Institutions (650),Institusi Lainnya
+"Monarch Recovery Holdings, Inc.",3,1,2,252,252,Other Institutions (650),Institusi Lainnya
+"NCC Business Services, Inc.",3,1,2,253,253,Other Institutions (650),Institusi Lainnya
+"Halsted Financial Services, LLC.",3,1,2,254,254,Other Institutions (650),Institusi Lainnya
+Gryphon Corp,3,0,3,255,255,Other Institutions (650),Institusi Lainnya
+"FirstSource Advantage, LLC",3,0,3,256,256,Other Institutions (650),Institusi Lainnya
+Credit Corp Solutions Inc.,3,0,3,257,257,Other Institutions (650),Institusi Lainnya
+"SIMM Associates, Inc.",3,0,3,258,258,Other Institutions (650),Institusi Lainnya
+Flurish Inc.,3,0,3,259,259,Other Institutions (650),Institusi Lainnya
+Consumer Portfolio Services,2,2,0,260,260,Other Institutions (650),Institusi Lainnya
+Federated Capital Corporation,2,0,2,261,261,Other Institutions (650),Institusi Lainnya
+"FactorTrust, Inc.",2,2,0,262,262,Other Institutions (650),Institusi Lainnya
+"The CBE Group, Inc.",2,1,1,263,263,Other Institutions (650),Institusi Lainnya
+"The CMI Group, Inc.",2,2,0,264,264,Other Institutions (650),Institusi Lainnya
+Tenet HealthCare Corporation,2,2,0,265,265,Other Institutions (650),Institusi Lainnya
+"Diversified Consultants, Inc.",2,1,1,266,266,Other Institutions (650),Institusi Lainnya
+Dovenmuehle Mortgage Inc.,2,2,0,267,267,Other Institutions (650),Institusi Lainnya
+"Daniels Norelli Scully & Cecere, P.C.",2,0,2,268,268,Other Institutions (650),Institusi Lainnya
+Stillman Law Office,2,1,1,269,269,Other Institutions (650),Institusi Lainnya
+"Walter Lee & Associates, LLC",2,0,2,270,270,Other Institutions (650),Institusi Lainnya
+"Credit Technologies, Inc.",2,1,1,271,271,Other Institutions (650),Institusi Lainnya
+"Crown Asset Management, LLC",2,0,2,272,272,Other Institutions (650),Institusi Lainnya
+"Scott Fetzer Financial Group, Inc.",2,0,2,273,273,Other Institutions (650),Institusi Lainnya
+"Shellpoint Partners, LLC",2,2,0,274,274,Other Institutions (650),Institusi Lainnya
+Solidus Group LLC.,2,1,1,275,275,Other Institutions (650),Institusi Lainnya
+"Selip & Stylianou, LLP",2,0,2,276,276,Other Institutions (650),Institusi Lainnya
+"Sterling Infosystems, Inc.",2,2,0,277,277,Other Institutions (650),Institusi Lainnya
+CAC Financial Corp,2,0,2,278,278,Other Institutions (650),Institusi Lainnya
+CARD Corporation,2,2,0,279,279,Other Institutions (650),Institusi Lainnya
+"American Financial Resources, Inc.",2,2,0,280,280,Other Institutions (650),Institusi Lainnya
+"Brock & Scott, PLLC",2,2,0,281,281,Other Institutions (650),Institusi Lainnya
+"Eastern Account Systems of Connecticut, Inc.",2,2,0,282,282,Other Institutions (650),Institusi Lainnya
+"Eltman Law, P.C.",2,0,2,283,283,Other Institutions (650),Institusi Lainnya
+Exeter Finance Corp,2,1,1,284,284,Other Institutions (650),Institusi Lainnya
+"Carrington Mortgage Holdings, LLC.",2,2,0,285,285,Other Institutions (650),Institusi Lainnya
+"Amsher Collection Services, Inc.",2,2,0,286,286,Other Institutions (650),Institusi Lainnya
+"Stenger & Stenger, P.C",2,0,2,287,287,Other Institutions (650),Institusi Lainnya
+US Gold Cards Inc,2,0,2,288,288,Other Institutions (650),Institusi Lainnya
+"Trident Asset Management, L.L.C.",2,2,0,289,289,Other Institutions (650),Institusi Lainnya
+Alorica Inc.,2,1,1,290,290,Other Institutions (650),Institusi Lainnya
+"United Debt Holdings, LLC",2,1,1,291,291,Other Institutions (650),Institusi Lainnya
+Zwicker & Associates,2,0,2,292,292,Other Institutions (650),Institusi Lainnya
+"Vital Solutions, Inc.",2,1,1,293,293,Other Institutions (650),Institusi Lainnya
+"The Best Service Co.,Inc",2,2,0,294,294,Other Institutions (650),Institusi Lainnya
+Premium Credit Bureau,2,1,1,295,295,Other Institutions (650),Institusi Lainnya
+"Preferred Credit, Inc.",2,1,1,296,296,Other Institutions (650),Institusi Lainnya
+Primary Financial Services L.L.C.,2,1,1,297,297,Other Institutions (650),Institusi Lainnya
+Avant Credit Corporation,2,0,2,298,298,Other Institutions (650),Institusi Lainnya
+Couch Conville & Blitt LLC,2,0,2,299,299,Other Institutions (650),Institusi Lainnya
+"Prepaid Ventures, LTD",2,2,0,300,300,Other Institutions (650),Institusi Lainnya
+"Remitly, Inc.",2,2,0,301,301,Other Institutions (650),Institusi Lainnya
+"ONLINE Information Services, Inc.",2,2,0,302,302,Other Institutions (650),Institusi Lainnya
+Oliphant Financial Corporation,2,0,2,303,303,Other Institutions (650),Institusi Lainnya
+"Great Western Bancorp, Inc.",2,2,0,304,304,Other Institutions (650),Institusi Lainnya
+Golden 1 Credit Union,2,2,0,305,305,Other Institutions (650),Institusi Lainnya
+P&L Acquisitions LLC,2,0,2,306,306,Other Institutions (650),Institusi Lainnya
+Patenaude & Felix APC,2,1,1,307,307,Other Institutions (650),Institusi Lainnya
+"One Technologies, LP",2,0,2,308,308,Other Institutions (650),Institusi Lainnya
+"Harley-Davidson Financial Services, Inc.",2,2,0,309,309,Other Institutions (650),Institusi Lainnya
+Fulton Friedman & Gullace LLP,2,1,1,310,310,Other Institutions (650),Institusi Lainnya
+"GCFS, Inc.",2,1,1,311,311,Other Institutions (650),Institusi Lainnya
+"Porsche Financial Services, Inc.",2,2,0,312,312,Other Institutions (650),Institusi Lainnya
+"Planet Home Lending, LLC",2,2,0,313,313,Other Institutions (650),Institusi Lainnya
+Genworth Financial,2,2,0,314,314,Other Institutions (650),Institusi Lainnya
+Penn Credit Corporation,2,1,1,315,315,Other Institutions (650),Institusi Lainnya
+"Rubin & Rothman, LLC",2,0,2,316,316,Other Institutions (650),Institusi Lainnya
+"SKO Brenner American, Inc.",2,1,1,317,317,Other Institutions (650),Institusi Lainnya
+"Bliksum, LLC",2,2,0,318,318,Other Institutions (650),Institusi Lainnya
+Bonneville Billing and Collections,2,1,1,319,319,Other Institutions (650),Institusi Lainnya
+Real Time Resolutions,2,0,2,320,320,Other Institutions (650),Institusi Lainnya
+"Raymond James Bank, N. A.",2,2,0,321,321,Other Institutions (650),Institusi Lainnya
+"Receivables Management Partners, LLC",2,2,0,322,322,Other Institutions (650),Institusi Lainnya
+"SCA Collections, Inc.",2,1,1,323,323,Other Institutions (650),Institusi Lainnya
+Residential Credit Solutions,2,2,0,324,324,Other Institutions (650),Institusi Lainnya
+Credit Bureau of Napa,2,0,2,325,325,Other Institutions (650),Institusi Lainnya
+"Contract Callers, Inc.",2,2,0,326,326,Other Institutions (650),Institusi Lainnya
+Convergys,2,0,2,327,327,Other Institutions (650),Institusi Lainnya
+Hunt & Henriques,2,0,2,328,328,Other Institutions (650),Institusi Lainnya
+"Cogent Road, Inc.",2,1,1,329,329,Other Institutions (650),Institusi Lainnya
+New American Funding,2,1,1,330,330,Other Institutions (650),Institusi Lainnya
+"Caliber Home Loans, Inc",2,2,0,331,331,Other Institutions (650),Institusi Lainnya
+"New Century Financial Services, Inc.",2,0,2,332,332,Other Institutions (650),Institusi Lainnya
+"Capital Alliance Financial, LLC",2,2,0,333,333,Other Institutions (650),Institusi Lainnya
+MidCountry Financial Corp.,2,2,0,334,334,Other Institutions (650),Institusi Lainnya
+Kirkland Asset Management LLC,2,1,1,335,335,Other Institutions (650),Institusi Lainnya
+"Mobiloans, LLC",2,2,0,336,336,Other Institutions (650),Institusi Lainnya
+Midwest Recovery Systems,2,1,1,337,337,Other Institutions (650),Institusi Lainnya
+"National Credit Systems,Inc.",2,2,0,338,338,Other Institutions (650),Institusi Lainnya
+"National Check Bureau, Inc.",2,0,2,339,339,Other Institutions (650),Institusi Lainnya
+"N.A.R., Inc.",2,2,0,340,340,Other Institutions (650),Institusi Lainnya
+"Monterey Financial Services, Inc.",2,1,1,341,341,Other Institutions (650),Institusi Lainnya
+Aqua Finance Inc,2,0,2,342,342,Other Institutions (650),Institusi Lainnya
+Nationwide Acceptance LLC,2,0,2,343,343,Other Institutions (650),Institusi Lainnya
+"Neuheisel Law Firm, P.C.",2,0,2,344,344,Other Institutions (650),Institusi Lainnya
+"Asta Funding, Inc",2,1,1,345,345,Other Institutions (650),Institusi Lainnya
+"Coinbase, Inc.",2,2,0,346,346,Other Institutions (650),Institusi Lainnya
+"Asset Recovery Solutions, LLC",2,0,2,347,347,Other Institutions (650),Institusi Lainnya
+"Mercantile Adjustment Bureau, LLC",2,0,2,348,348,Other Institutions (650),Institusi Lainnya
+"Incomm Holdings, Inc.",2,1,1,349,349,Other Institutions (650),Institusi Lainnya
+"Legal Prevention Services, LLC.",2,0,2,350,350,Other Institutions (650),Institusi Lainnya
+"Mariner Finance, LLC",2,1,1,351,351,Other Institutions (650),Institusi Lainnya
+"Liberty Holdings, LLC",2,1,1,352,352,Other Institutions (650),Institusi Lainnya
+"Legal Recovery Law Offices, Inc",2,0,2,353,353,Other Institutions (650),Institusi Lainnya
+"I.C. System, Inc.",2,2,0,354,354,Other Institutions (650),Institusi Lainnya
+Messerli & Kramer P.A.,2,0,2,355,355,Other Institutions (650),Institusi Lainnya
+Mercedes-Benz Financial Services,2,2,0,356,356,Other Institutions (650),Institusi Lainnya
+Kirschenbaum & Phillips P.C,2,0,2,357,357,Other Institutions (650),Institusi Lainnya
+LoanDepot,2,0,2,358,358,Other Institutions (650),Institusi Lainnya
+Logan View LLC,2,0,2,359,359,Other Institutions (650),Institusi Lainnya
+"Love, Beal & Nixon, P.C.",2,0,2,360,360,Other Institutions (650),Institusi Lainnya
+"MIB Group, Inc.",2,2,0,361,361,Other Institutions (650),Institusi Lainnya
+"Allgate Financial, LLC",2,0,2,362,362,Other Institutions (650),Institusi Lainnya
+Alliant Capital Management LLC,2,0,2,363,363,Other Institutions (650),Institusi Lainnya
+CarFinance Capital LLC,2,1,1,364,364,Other Institutions (650),Institusi Lainnya
+"Westlake Services, LLC",2,2,0,365,365,Other Institutions (650),Institusi Lainnya
+ACS Education Services,1,1,0,366,366,Other Institutions (650),Institusi Lainnya
+"APPLE RECOVERY, LLC",1,0,1,367,367,Other Institutions (650),Institusi Lainnya
+"AR Resources, Inc.",1,0,1,368,368,Other Institutions (650),Institusi Lainnya
+ARM WNY LLC,1,1,0,369,369,Other Institutions (650),Institusi Lainnya
+"ATG Credit, LLC",1,1,0,370,370,Other Institutions (650),Institusi Lainnya
+"Aargon Agency, Inc.",1,1,0,371,371,Other Institutions (650),Institusi Lainnya
+"Acceptance Rentals, Inc.",1,0,1,372,372,Other Institutions (650),Institusi Lainnya
+"Account Discovery Systems, LLC",1,0,1,373,373,Other Institutions (650),Institusi Lainnya
+"Account Recovery Specialists, Inc.",1,1,0,374,374,Other Institutions (650),Institusi Lainnya
+"Acquired Assets, Ltd.",1,1,0,375,375,Other Institutions (650),Institusi Lainnya
+Ad Astra Recovery Services Inc,1,0,1,376,376,Other Institutions (650),Institusi Lainnya
+Universal Fidelity LP,1,0,1,377,377,Other Institutions (650),Institusi Lainnya
+Cumulus Funding LLC,1,1,0,378,378,Other Institutions (650),Institusi Lainnya
+"Credit Systems International, Inc.",1,1,0,379,379,Other Institutions (650),Institusi Lainnya
+1st Franklin Financial Corporation,1,1,0,380,380,Other Institutions (650),Institusi Lainnya
+"Zakheim Law Group, P.A.",1,0,1,381,381,Other Institutions (650),Institusi Lainnya
+Worth Finance Corporation,1,1,0,382,382,Other Institutions (650),Institusi Lainnya
+"WAKEFIELD & ASSOCIATES, INC.",1,0,1,383,383,Other Institutions (650),Institusi Lainnya
+Vion Holdco I LLC,1,0,1,384,384,Other Institutions (650),Institusi Lainnya
+"Veros Credit, LLC",1,1,0,385,385,Other Institutions (650),Institusi Lainnya
+Trans-Fast Remittance LLC,1,1,0,386,386,Other Institutions (650),Institusi Lainnya
+"Thomas, King & Associates",1,0,1,387,387,Other Institutions (650),Institusi Lainnya
+"Thomas Kerns McKnight, LLP",1,0,1,388,388,Other Institutions (650),Institusi Lainnya
+The Star Financial,1,1,0,389,389,Other Institutions (650),Institusi Lainnya
+The Moore Law Group,1,0,1,390,390,Other Institutions (650),Institusi Lainnya
+The McCue Mortgage Company,1,1,0,391,391,Other Institutions (650),Institusi Lainnya
+The Law Office of John P. Frye P.C.,1,0,1,392,392,Other Institutions (650),Institusi Lainnya
+The Law Firm of Allan C. Smith,1,0,1,393,393,Other Institutions (650),Institusi Lainnya
+"Mark A. Kirkorsky, PC",1,0,1,394,394,Other Institutions (650),Institusi Lainnya
+Marauder Corporation,1,0,1,395,395,Other Institutions (650),Institusi Lainnya
+"Manhattan Beach Venture, LLC",1,1,0,396,396,Other Institutions (650),Institusi Lainnya
+"Linear Title & Closing, Ltd",1,1,0,397,397,Other Institutions (650),Institusi Lainnya
+"Liberty Credit Services, Inc.",1,0,1,398,398,Other Institutions (650),Institusi Lainnya
+"Lendmark Financial Services, LLC",1,1,0,399,399,Other Institutions (650),Institusi Lainnya
+"Law Offices of Krista L. White & Associates, P.S.",1,0,1,400,400,Other Institutions (650),Institusi Lainnya
+"Law Offices of Ed Overcash, LLC",1,0,1,401,401,Other Institutions (650),Institusi Lainnya
+"Kramer & Frank, P.C.",1,0,1,402,402,Other Institutions (650),Institusi Lainnya
+Kohn Law Firm S.C.,1,0,1,403,403,Other Institutions (650),Institusi Lainnya
+"Mandarich Law Group, LLP",1,0,1,404,404,Other Institutions (650),Institusi Lainnya
+"Malcolm S. Gerald and Associates, Inc.",1,0,1,405,405,Other Institutions (650),Institusi Lainnya
+Main Street Personal Finance,1,1,0,406,406,Other Institutions (650),Institusi Lainnya
+MTACC Inc.,1,0,1,407,407,Other Institutions (650),Institusi Lainnya
+"MST Financial Services, L.L.C.",1,1,0,408,408,Other Institutions (650),Institusi Lainnya
+"MFP, inc.",1,1,0,409,409,Other Institutions (650),Institusi Lainnya
+"Integrity Solution Services, Inc.",1,0,1,410,410,Other Institutions (650),Institusi Lainnya
+Immediate Credit Recovery,1,1,0,411,411,Other Institutions (650),Institusi Lainnya
+Consumer Asset Management (Texas),1,0,1,412,412,Other Institutions (650),Institusi Lainnya
+Condor Capital Corp.,1,1,0,413,413,Other Institutions (650),Institusi Lainnya
+"Concorde Land Title Services, Inc.",1,1,0,414,414,Other Institutions (650),Institusi Lainnya
+ConServe,1,1,0,415,415,Other Institutions (650),Institusi Lainnya
+"Commonwealth Financial Systems, Inc.",1,0,1,416,416,Other Institutions (650),Institusi Lainnya
+"CommonBond, Inc.",1,1,0,417,417,Other Institutions (650),Institusi Lainnya
+"Meridian Financial Services, Inc.",1,1,0,418,418,Other Institutions (650),Institusi Lainnya
+Mendelson Law Firm,1,0,1,419,419,Other Institutions (650),Institusi Lainnya
+"Mel S. Harris and Associates, LLC",1,0,1,420,420,Other Institutions (650),Institusi Lainnya
+"Medical Society Business Services, Inc.",1,1,0,421,421,Other Institutions (650),Institusi Lainnya
+Medical Business Bureau,1,1,0,422,422,Other Institutions (650),Institusi Lainnya
+"Media Collections, Inc",1,1,0,423,423,Other Institutions (650),Institusi Lainnya
+"McCullough Payne & Haan, LLC",1,0,1,424,424,Other Institutions (650),Institusi Lainnya
+Mathew Aaron Holdings Inc.,1,0,1,425,425,Other Institutions (650),Institusi Lainnya
+"Nationwide Debt Management Solutions, LLC",1,0,1,426,426,Other Institutions (650),Institusi Lainnya
+Nations Recovery Center,1,0,1,427,427,Other Institutions (650),Institusi Lainnya
+Nations Holding Company,1,1,0,428,428,Other Institutions (650),Institusi Lainnya
+"National Recoveries, Inc.",1,0,1,429,429,Other Institutions (650),Institusi Lainnya
+"National Enterprise Systems, Inc.",1,0,1,430,430,Other Institutions (650),Institusi Lainnya
+"National Credit Adjusters, LLC",1,1,0,431,431,Other Institutions (650),Institusi Lainnya
+NELSON AND KENNARD,1,1,0,432,432,Other Institutions (650),Institusi Lainnya
+"NCB Management Services, Inc.",1,0,1,433,433,Other Institutions (650),Institusi Lainnya
+Mullooly Jeffrey Rooney & Flynn,1,0,1,434,434,Other Institutions (650),Institusi Lainnya
+Movement Mortgage,1,1,0,435,435,Other Institutions (650),Institusi Lainnya
+"Moss Law Firm, P.C.",1,0,1,436,436,Other Institutions (650),Institusi Lainnya
+"Money Transfer Systems, Inc.",1,1,0,437,437,Other Institutions (650),Institusi Lainnya
+"Miller, Stark, Klein and Associates",1,1,0,438,438,Other Institutions (650),Institusi Lainnya
+Mid-Atlantic Consumer Services,1,0,1,439,439,Other Institutions (650),Institusi Lainnya
+"Meyer & Njus, P.A.",1,0,1,440,440,Other Institutions (650),Institusi Lainnya
+"J J Marshall & Associates, Inc",1,1,0,441,441,Other Institutions (650),Institusi Lainnya
+"Associated Credit Services, Inc.",1,1,0,442,442,Other Institutions (650),Institusi Lainnya
+Commercial Recovery Systems,1,0,1,443,443,Other Institutions (650),Institusi Lainnya
+Commercial Credit Counseling Services Inc.,1,1,0,444,444,Other Institutions (650),Institusi Lainnya
+Collection Bureau Incorporated,1,1,0,445,445,Other Institutions (650),Institusi Lainnya
+"Collectech Diversified, Inc.",1,1,0,446,446,Other Institutions (650),Institusi Lainnya
+"Coast Professional, Inc.",1,1,0,447,447,Other Institutions (650),Institusi Lainnya
+Hometown Equity Mortgage,1,0,1,448,448,Other Institutions (650),Institusi Lainnya
+Home Financing Center,1,1,0,449,449,Other Institutions (650),Institusi Lainnya
+Hollis Cobb Associates,1,0,1,450,450,Other Institutions (650),Institusi Lainnya
+"Henley, Lotterhos & Henley, PLLC",1,0,1,451,451,Other Institutions (650),Institusi Lainnya
+Helm Associates,1,1,0,452,452,Other Institutions (650),Institusi Lainnya
+"Asset Management Professionals, LLC",1,0,1,453,453,Other Institutions (650),Institusi Lainnya
+Argon Credit,1,1,0,454,454,Other Institutions (650),Institusi Lainnya
+Arbor Residential Mortgage LLC,1,1,0,455,455,Other Institutions (650),Institusi Lainnya
+"Apple Law Group, Inc.",1,0,1,456,456,Other Institutions (650),Institusi Lainnya
+Nationwide Financial Group,1,0,1,457,457,Other Institutions (650),Institusi Lainnya
+"Northstar Location Services, LLC",1,0,1,458,458,Other Institutions (650),Institusi Lainnya
+Northeast Collection Bureau,1,1,0,459,459,Other Institutions (650),Institusi Lainnya
+NorthStar Technologies,1,1,0,460,460,Other Institutions (650),Institusi Lainnya
+Clayton Holdings LLC,1,1,0,461,461,Other Institutions (650),Institusi Lainnya
+City Worth Mortgage LLC,1,1,0,462,462,Other Institutions (650),Institusi Lainnya
+"Citi Management Group, LLC",1,0,1,463,463,Other Institutions (650),Institusi Lainnya
+"California Business Bureau, Inc.",1,1,0,464,464,Other Institutions (650),Institusi Lainnya
+Caine & Weiner Co. Inc.,1,1,0,465,465,Other Institutions (650),Institusi Lainnya
+"COLLECTION SERVICES OF ATHENS, INC.",1,0,1,466,466,Other Institutions (650),Institusi Lainnya
+CIS Direct Lending,1,1,0,467,467,Other Institutions (650),Institusi Lainnya
+"CHS, Inc.",1,1,0,468,468,Other Institutions (650),Institusi Lainnya
+"CCS Financial Services, Inc.",1,1,0,469,469,Other Institutions (650),Institusi Lainnya
+Network Capital Funding Corporation,1,1,0,470,470,Other Institutions (650),Institusi Lainnya
+Nelson Cruz & Associates LLC,1,0,1,471,471,Other Institutions (650),Institusi Lainnya
+"Neighborhood Assistance Corporation of America (""NACA"")",1,1,0,472,472,Other Institutions (650),Institusi Lainnya
+"Atlantic Credit & Finance, Inc.",1,0,1,473,473,Other Institutions (650),Institusi Lainnya
+"Oxford Law, LLC",1,0,1,474,474,Other Institutions (650),Institusi Lainnya
+"Orions Management Group, LLC",1,0,1,475,475,Other Institutions (650),Institusi Lainnya
+Oracle Financial Group LLC.,1,0,1,476,476,Other Institutions (650),Institusi Lainnya
+"Optio Solutions, LLC",1,1,0,477,477,Other Institutions (650),Institusi Lainnya
+"Operating Partners Co., LLC",1,0,1,478,478,Other Institutions (650),Institusi Lainnya
+"Openonline, LLC",1,1,0,479,479,Other Institutions (650),Institusi Lainnya
+"Hello Digit, Inc",1,1,0,480,480,Other Institutions (650),Institusi Lainnya
+"Hayt Hayt & Landau, P.L. (FL)",1,0,1,481,481,Other Institutions (650),Institusi Lainnya
+"Hameroff Law Group, P.C.",1,0,1,482,482,Other Institutions (650),Institusi Lainnya
+HIGHLAND FINANCIAL SERVICES (Closed),1,1,0,483,483,Other Institutions (650),Institusi Lainnya
+Greene & Cooper Collections LLC,1,0,1,484,484,Other Institutions (650),Institusi Lainnya
+Great Lakes,1,1,0,485,485,Other Institutions (650),Institusi Lainnya
+Grant & Weber,1,1,0,486,486,Other Institutions (650),Institusi Lainnya
+Global Tel*Link Corporation,1,1,0,487,487,Other Institutions (650),Institusi Lainnya
+"Omni Financial Group, Inc",1,1,0,488,488,Other Institutions (650),Institusi Lainnya
+Novea Portfolio Management LLC,1,0,1,489,489,Other Institutions (650),Institusi Lainnya
+Plaza Home Mortgage,1,0,1,490,490,Other Institutions (650),Institusi Lainnya
+"Plastyc, Inc.",1,0,1,491,491,Other Institutions (650),Institusi Lainnya
+"Pinnacle Recovery, Inc.",1,0,1,492,492,Other Institutions (650),Institusi Lainnya
+"Persolve, LLC - Legal - Series 2",1,0,1,493,493,Other Institutions (650),Institusi Lainnya
+"Peroutka, Miller, Klima & Peters, P.A.",1,0,1,494,494,Other Institutions (650),Institusi Lainnya
+Genpact Limited,1,0,1,495,495,Other Institutions (650),Institusi Lainnya
+Genesis Lending,1,0,1,496,496,Other Institutions (650),Institusi Lainnya
+Gatestone & Co. International Inc.,1,0,1,497,497,Other Institutions (650),Institusi Lainnya
+"GMA Investments, LLC",1,0,1,498,498,Other Institutions (650),Institusi Lainnya
+"GAMACHE & MYERS, PC",1,0,1,499,499,Other Institutions (650),Institusi Lainnya
+Freedom Mortgage,1,1,0,500,500,Other Institutions (650),Institusi Lainnya
+"Focused Recovery Solutions, Inc.",1,1,0,501,501,Other Institutions (650),Institusi Lainnya
+"First Step Group, LLC",1,0,1,502,502,Other Institutions (650),Institusi Lainnya
+"Paramount Recovery Systems, L.P.",1,1,0,503,503,Other Institutions (650),Institusi Lainnya
+"Pacific Union Financial, LLC",1,1,0,504,504,Other Institutions (650),Institusi Lainnya
+"P&B Capital Group, LLC",1,0,1,505,505,Other Institutions (650),Institusi Lainnya
+"RHF Commercial Capital, LLC",1,1,0,506,506,Other Institutions (650),Institusi Lainnya
+"RGS Financial, Inc.",1,0,1,507,507,Other Institutions (650),Institusi Lainnya
+"RFNA, LP",1,1,0,508,508,Other Institutions (650),Institusi Lainnya
+"R.M. Galicia, Inc.",1,1,0,509,509,Other Institutions (650),Institusi Lainnya
+Pulte Mortgage,1,1,0,510,510,Other Institutions (650),Institusi Lainnya
+"Puerto Rico Consumer Debt Management Co., Inc.",1,0,1,511,511,Other Institutions (650),Institusi Lainnya
+"Protas, Spivok & Collins, LLC",1,0,1,512,512,Other Institutions (650),Institusi Lainnya
+"Prosper Marketplace, Inc.",1,1,0,513,513,Other Institutions (650),Institusi Lainnya
+"Progressive Financial Services, Inc.",1,0,1,514,514,Other Institutions (650),Institusi Lainnya
+"Professional Finance Company, Inc.",1,1,0,515,515,Other Institutions (650),Institusi Lainnya
+"Professional Bureau of Collections of Maryland, Inc.",1,0,1,516,516,Other Institutions (650),Institusi Lainnya
+"Prime Mortgage Lending, Inc.",1,1,0,517,517,Other Institutions (650),Institusi Lainnya
+Primary Residential Mortgage,1,1,0,518,518,Other Institutions (650),Institusi Lainnya
+"Prestige Financial Services, Inc.",1,1,0,519,519,Other Institutions (650),Institusi Lainnya
+Premier Recovery Group,1,0,1,520,520,Other Institutions (650),Institusi Lainnya
+Polaris Home Funding Corp,1,1,0,521,521,Other Institutions (650),Institusi Lainnya
+"Bremer Bank, National Association",1,1,0,522,522,Other Institutions (650),Institusi Lainnya
+Blackrock Mitigation Group LLC,1,0,1,523,523,Other Institutions (650),Institusi Lainnya
+Blackhawk Finance,1,1,0,524,524,Other Institutions (650),Institusi Lainnya
+Credit One LLC,1,0,1,525,525,Other Institutions (650),Institusi Lainnya
+"Conville & Conville, PLLC",1,0,1,526,526,Other Institutions (650),Institusi Lainnya
+Automobile Acceptance Corporation,1,1,0,527,527,Other Institutions (650),Institusi Lainnya
+First Marblehead Education Resources,1,1,0,528,528,Other Institutions (650),Institusi Lainnya
+"First Investors Financial Services Group, Inc.",1,0,1,529,529,Other Institutions (650),Institusi Lainnya
+"First Financial Services, Inc.",1,1,0,530,530,Other Institutions (650),Institusi Lainnya
+First Credit Services Inc.,1,1,0,531,531,Other Institutions (650),Institusi Lainnya
+"First Community Mortgage, Inc.",1,1,0,532,532,Other Institutions (650),Institusi Lainnya
+"First American Mitigators, PLLC.",1,1,0,533,533,Other Institutions (650),Institusi Lainnya
+"Finkelstein, Kern, Steinberg & Cunningham, PC",1,0,1,534,534,Other Institutions (650),Institusi Lainnya
+Financial Business and Consumer Solutions.,1,0,1,535,535,Other Institutions (650),Institusi Lainnya
+Finance Store Inc.,1,0,1,536,536,Other Institutions (650),Institusi Lainnya
+"Brightwater Capital, LLC",1,0,1,537,537,Other Institutions (650),Institusi Lainnya
+Round Point Mortgage,1,1,0,538,538,Other Institutions (650),Institusi Lainnya
+Rossman & Co & PCB,1,0,1,539,539,Other Institutions (650),Institusi Lainnya
+"Robert W. Warner & Associates, P.C.",1,0,1,540,540,Other Institutions (650),Institusi Lainnya
+Riverwalk Financial Corporation,1,0,1,541,541,Other Institutions (650),Institusi Lainnya
+Reverse Mortgage Solutions,1,1,0,542,542,Other Institutions (650),Institusi Lainnya
+Revenue Recovery Corporation,1,1,0,543,543,Other Institutions (650),Institusi Lainnya
+Residential Ttitle & Escrow Co,1,1,0,544,544,Other Institutions (650),Institusi Lainnya
+Residential Home Funding Corp,1,1,0,545,545,Other Institutions (650),Institusi Lainnya
+"ResidentCollect, Inc.",1,1,0,546,546,Other Institutions (650),Institusi Lainnya
+"Regional Acquisition Group, Inc.",1,0,1,547,547,Other Institutions (650),Institusi Lainnya
+"Recovery Partners, LLC",1,1,0,548,548,Other Institutions (650),Institusi Lainnya
+Receivables Management Corporation,1,1,0,549,549,Other Institutions (650),Institusi Lainnya
+"Razor Capital, LLC",1,0,1,550,550,Other Institutions (650),Institusi Lainnya
+"Rausch, Sturm, Israel, Enerson & Hornik, LLC",1,0,1,551,551,Other Institutions (650),Institusi Lainnya
+"RSH & Associates, LLC",1,1,0,552,552,Other Institutions (650),Institusi Lainnya
+Bridgecrest Acceptance Corporation,1,1,0,553,553,Other Institutions (650),Institusi Lainnya
+"Sentry Credit, Inc.",1,0,1,554,554,Other Institutions (650),Institusi Lainnya
+"Semper Home Loans, Inc.",1,1,0,555,555,Other Institutions (650),Institusi Lainnya
+Security Finance,1,1,0,556,556,Other Institutions (650),Institusi Lainnya
+Consumer Financial Services,1,1,0,557,557,Other Institutions (650),Institusi Lainnya
+"Consumer Education Services, Inc.",1,0,1,558,558,Other Institutions (650),Institusi Lainnya
+"Consumer Defense Group, LLC",1,0,1,559,559,Other Institutions (650),Institusi Lainnya
+"Bankers Healthcare Group, LLC",1,0,1,560,560,Other Institutions (650),Institusi Lainnya
+Fedloan Help,1,1,0,561,561,Other Institutions (650),Institusi Lainnya
+Federal Reserve,1,1,0,562,562,Other Institutions (650),Institusi Lainnya
+"Fay Servicing, LLC",1,1,0,563,563,Other Institutions (650),Institusi Lainnya
+Fairway Independent Mortgage Corporation,1,1,0,564,564,Other Institutions (650),Institusi Lainnya
+FRIC HOLDING CORPORATION,1,0,1,565,565,Other Institutions (650),Institusi Lainnya
+SERVICELINK LOSS MITIGATION SERVICES,1,1,0,566,566,Other Institutions (650),Institusi Lainnya
+"Russell W Richardson, Attorney at Law",1,1,0,567,567,Other Institutions (650),Institusi Lainnya
+"Rozlin Financial Group, Inc.",1,0,1,568,568,Other Institutions (650),Institusi Lainnya
+Round Two Recovery,1,0,1,569,569,Other Institutions (650),Institusi Lainnya
+"Cedars Business Services, LLC",1,0,1,570,570,Other Institutions (650),Institusi Lainnya
+Ceannate,1,1,0,571,571,Other Institutions (650),Institusi Lainnya
+Castle Credit Co Holdings,1,0,1,572,572,Other Institutions (650),Institusi Lainnya
+Castle & Cooke Mortgage,1,1,0,573,573,Other Institutions (650),Institusi Lainnya
+American Coradius International LLC,1,0,1,574,574,Other Institutions (650),Institusi Lainnya
+AmeriNational Community Services,1,1,0,575,575,Other Institutions (650),Institusi Lainnya
+"AmeriHome Mortgage Company, LLC",1,1,0,576,576,Other Institutions (650),Institusi Lainnya
+Southern Management Systems Inc.,1,1,0,577,577,Other Institutions (650),Institusi Lainnya
+Southern Management Corp,1,1,0,578,578,Other Institutions (650),Institusi Lainnya
+"Southeast Mortgage of Georgia, Inc.",1,1,0,579,579,Other Institutions (650),Institusi Lainnya
+"Social Finance, Inc.",1,1,0,580,580,Other Institutions (650),Institusi Lainnya
+Smith Debnam Narron Drake Saintsing & Myers LLP,1,0,1,581,581,Other Institutions (650),Institusi Lainnya
+"Skrill USA, Inc.",1,1,0,582,582,Other Institutions (650),Institusi Lainnya
+"Sharinn & Lipshie, P.C.",1,0,1,583,583,Other Institutions (650),Institusi Lainnya
+"Sessoms & Rogers, P.A.",1,0,1,584,584,Other Institutions (650),Institusi Lainnya
+Servatus Corporation,1,1,0,585,585,Other Institutions (650),Institusi Lainnya
+"Buffaloe & Associates, PLC",1,0,1,586,586,Other Institutions (650),Institusi Lainnya
+"Cheek Law Offices, LLC",1,0,1,587,587,Other Institutions (650),Institusi Lainnya
+"Check into Cash, Inc.",1,1,0,588,588,Other Institutions (650),Institusi Lainnya
+"FMA Alliance, Ltd.",1,0,1,589,589,Other Institutions (650),Institusi Lainnya
+FCI Lender Services Inc.,1,0,1,590,590,Other Institutions (650),Institusi Lainnya
+"Express Recovery Services, Inc.",1,1,0,591,591,Other Institutions (650),Institusi Lainnya
+"Evans Law Associates, P.C.",1,0,1,592,592,Other Institutions (650),Institusi Lainnya
+"Equity National Title and Closing Services, Inc.",1,1,0,593,593,Other Institutions (650),Institusi Lainnya
+Equitable Acceptance Corporation,1,0,1,594,594,Other Institutions (650),Institusi Lainnya
+"Enhanced Acquisitions, LLC",1,1,0,595,595,Other Institutions (650),Institusi Lainnya
+"Emmett L. Goodman, Jr., LLC",1,0,1,596,596,Other Institutions (650),Institusi Lainnya
+Element Global Services,1,0,1,597,597,Other Institutions (650),Institusi Lainnya
+"EOS Holdings, Inc.",1,0,1,598,598,Other Institutions (650),Institusi Lainnya
+"EMCC Holdings, LLC",1,0,1,599,599,Other Institutions (650),Institusi Lainnya
+"Dynamic Recovery Services, Inc.",1,1,0,600,600,Other Institutions (650),Institusi Lainnya
+Central Portfolio Control Inc.,1,0,1,601,601,Other Institutions (650),Institusi Lainnya
+"TDF Financial Services, Inc",1,1,0,602,602,Other Institutions (650),Institusi Lainnya
+Sunrise Credit Services Inc.,1,1,0,603,603,Other Institutions (650),Institusi Lainnya
+"Strategic Alliances, Inc.",1,1,0,604,604,Other Institutions (650),Institusi Lainnya
+Stern & Stern. P.C.,1,1,0,605,605,Other Institutions (650),Institusi Lainnya
+"Square One Financial, LLC",1,0,1,606,606,Other Institutions (650),Institusi Lainnya
+"Special Financing Company, LLC",1,1,0,607,607,Other Institutions (650),Institusi Lainnya
+"Southwest Credit Systems, L.P.",1,1,0,608,608,Other Institutions (650),Institusi Lainnya
+Southern Star Automotive Inc.,1,1,0,609,609,Other Institutions (650),Institusi Lainnya
+"Andreu, Palma & Andreu, PL",1,0,1,610,610,Other Institutions (650),Institusi Lainnya
+Amscot Corporation,1,0,1,611,611,Other Institutions (650),Institusi Lainnya
+Amerisave,1,1,0,612,612,Other Institutions (650),Institusi Lainnya
+American Title Corp,1,1,0,613,613,Other Institutions (650),Institusi Lainnya
+"American Internet Mortgage, Inc",1,1,0,614,614,Other Institutions (650),Institusi Lainnya
+"American Financial Network, Inc.",1,1,0,615,615,Other Institutions (650),Institusi Lainnya
+"American Credit Acceptance, LLC",1,0,1,616,616,Other Institutions (650),Institusi Lainnya
+"Bursey & Associates, P.C.",1,0,1,617,617,Other Institutions (650),Institusi Lainnya
+"The Bureaus, Inc.",1,0,1,618,618,Other Institutions (650),Institusi Lainnya
+Tesani Management Inc,1,1,0,619,619,Other Institutions (650),Institusi Lainnya
+"Tenaglia & Hunt, PA",1,0,1,620,620,Other Institutions (650),Institusi Lainnya
+"Dyck-O'Neal, Inc.",1,1,0,621,621,Other Institutions (650),Institusi Lainnya
+DriveTime,1,1,0,622,622,Other Institutions (650),Institusi Lainnya
+"Diversified Adjustment Service, Inc.",1,0,1,623,623,Other Institutions (650),Institusi Lainnya
+Diverse Funding Associates LLC,1,0,1,624,624,Other Institutions (650),Institusi Lainnya
+Diverse Financial Enterprises,1,1,0,625,625,Other Institutions (650),Institusi Lainnya
+"Denovus Corporation, Ltd.",1,0,1,626,626,Other Institutions (650),Institusi Lainnya
+"Dennis Dillon Auto Park and Truck Center, Inc.,",1,0,1,627,627,Other Institutions (650),Institusi Lainnya
+Deca Financial Services LLC (Closed),1,1,0,628,628,Other Institutions (650),Institusi Lainnya
+"Data and Contact Management Solutions, LLC",1,0,1,629,629,Other Institutions (650),Institusi Lainnya
+"Data Search NY, Inc.",1,0,1,630,630,Other Institutions (650),Institusi Lainnya
+Data Check of America LLC,1,1,0,631,631,Other Institutions (650),Institusi Lainnya
+DFC Global Corp,1,1,0,632,632,Other Institutions (650),Institusi Lainnya
+Tammac Holdings,1,1,0,633,633,Other Institutions (650),Institusi Lainnya
+"VW Credit, Inc",1,1,0,634,634,Other Institutions (650),Institusi Lainnya
+United Student Aid (USA) Funds,1,0,1,635,635,Other Institutions (650),Institusi Lainnya
+United Revenue Corporation,1,0,1,636,636,Other Institutions (650),Institusi Lainnya
+United Guaranty,1,1,0,637,637,Other Institutions (650),Institusi Lainnya
+ADR ARBITRATION SERVICES (Closed),1,0,1,638,638,Other Institutions (650),Institusi Lainnya
+"Unique Management Services, Inc",1,1,0,639,639,Other Institutions (650),Institusi Lainnya
+AMRON PROFESSIONAL SERVICES,1,0,1,640,640,Other Institutions (650),Institusi Lainnya
+Western Portfolio Assets,1,1,0,641,641,Other Institutions (650),Institusi Lainnya
+"West Bay Acquisitions, LLC",1,1,0,642,642,Other Institutions (650),Institusi Lainnya
+"Weinstein & Riley, P.S.",1,0,1,643,643,Other Institutions (650),Institusi Lainnya
+Weinman Acquisition Group,1,0,1,644,644,Other Institutions (650),Institusi Lainnya
+"Admin Recovery, LLC",1,0,1,645,645,Other Institutions (650),Institusi Lainnya
+"Adir International, LLC",1,0,1,646,646,Other Institutions (650),Institusi Lainnya
+U.S. Auto Credit Corporation,1,1,0,647,647,Other Institutions (650),Institusi Lainnya
+Turning Point Solutions LLC,1,0,1,648,648,Other Institutions (650),Institusi Lainnya
+"TruHome Solutions, LLC",1,1,0,649,649,Other Institutions (650),Institusi Lainnya
+"Lyons, Doughty & Veldhuis, P.C.",1,0,1,650,650,Other Institutions (650),Institusi Lainnya
+"Lustig, Glaser & Wilson, P.C.",1,0,1,651,651,Other Institutions (650),Institusi Lainnya
+Lobel Financial Corporation,1,0,1,652,652,Other Institutions (650),Institusi Lainnya
+"Allied Fidelity Services, LLC",1,1,0,653,653,Other Institutions (650),Institusi Lainnya
+Allied Data Corporation,1,0,1,654,654,Other Institutions (650),Institusi Lainnya
+Allied Credit Consultants,1,1,0,655,655,Other Institutions (650),Institusi Lainnya
+"Alliance Financial Resources, LLC",1,1,0,656,656,Other Institutions (650),Institusi Lainnya
+Alegria Auto Sales,1,1,0,657,657,Other Institutions (650),Institusi Lainnya
+"Afni, Inc.",1,0,1,658,658,Other Institutions (650),Institusi Lainnya
+"CarMax, Inc.",1,1,0,659,659,Other Institutions (650),Institusi Lainnya
+Windham Professionals,1,1,0,660,660,Other Institutions (650),Institusi Lainnya
+"Williams & Fudge, Inc",1,1,0,661,661,Other Institutions (650),Institusi Lainnya
+Western-Shamrock Corporation,1,1,0,662,662,Other Institutions (650),Institusi Lainnya
+"Veldos, LLC",1,0,1,663,663,Other Institutions (650),Institusi Lainnya
+Vargo & Janson PC,1,0,1,664,664,Other Institutions (650),Institusi Lainnya
+Van Ru Credit Corporation,1,0,1,665,665,Other Institutions (650),Institusi Lainnya

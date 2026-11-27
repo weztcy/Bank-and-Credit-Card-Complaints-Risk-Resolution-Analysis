@@ -1,0 +1,39 @@
+product,issue,issue_theme,issue_key
+Bank account or service,"Account opening, closing, or management",Account Lifecycle & Service,1
+Bank account or service,Deposits and withdrawals,"Deposits, Payments & Transactions",2
+Bank account or service,"Making/receiving payments, sending money","Deposits, Payments & Transactions",3
+Bank account or service,Problems caused by my funds being low,"Fees, Interest & Low Funds",4
+Bank account or service,Using a debit or ATM card,"Deposits, Payments & Transactions",5
+Credit card,APR or interest rate,"Fees, Interest & Low Funds",6
+Credit card,Advertising and marketing,"Credit Reporting, Collections & Policy",7
+Credit card,Application processing delay,Other / General,8
+Credit card,Arbitration,"Credit Reporting, Collections & Policy",9
+Credit card,Balance transfer,"Deposits, Payments & Transactions",10
+Credit card,Balance transfer fee,"Deposits, Payments & Transactions",11
+Credit card,Bankruptcy,"Credit Reporting, Collections & Policy",12
+Credit card,Billing disputes,"Fraud, Theft & Billing Disputes",13
+Credit card,Billing statement,Other / General,14
+Credit card,Cash advance,"Deposits, Payments & Transactions",15
+Credit card,Cash advance fee,"Deposits, Payments & Transactions",16
+Credit card,Closing/Cancelling account,Account Lifecycle & Service,17
+Credit card,Collection debt dispute,"Credit Reporting, Collections & Policy",18
+Credit card,Collection practices,"Credit Reporting, Collections & Policy",19
+Credit card,Convenience checks,Other / General,20
+Credit card,Credit card protection / Debt protection,Other / General,21
+Credit card,Credit determination,Other / General,22
+Credit card,Credit line increase/decrease,Other / General,23
+Credit card,Credit reporting,"Credit Reporting, Collections & Policy",24
+Credit card,Customer service / Customer relations,Account Lifecycle & Service,25
+Credit card,Delinquent account,"Credit Reporting, Collections & Policy",26
+Credit card,Forbearance / Workout plans,"Credit Reporting, Collections & Policy",27
+Credit card,Identity theft / Fraud / Embezzlement,"Fraud, Theft & Billing Disputes",28
+Credit card,Late fee,"Fees, Interest & Low Funds",29
+Credit card,Other,Other / General,30
+Credit card,Other fee,"Fees, Interest & Low Funds",31
+Credit card,Overlimit fee,"Fees, Interest & Low Funds",32
+Credit card,Payoff process,"Credit Reporting, Collections & Policy",33
+Credit card,Privacy,Other / General,34
+Credit card,Rewards,Other / General,35
+Credit card,Sale of account,Other / General,36
+Credit card,Transaction issue,"Deposits, Payments & Transactions",37
+Credit card,Unsolicited issuance of credit card,Other / General,38

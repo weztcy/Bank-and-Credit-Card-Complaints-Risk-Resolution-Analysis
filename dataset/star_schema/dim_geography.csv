@@ -1,0 +1,64 @@
+state_clean,state_name,region,geo_key
+AA,Armed Forces Americas,Military,1
+AE,Armed Forces Europe,Military,2
+AK,Alaska,West,3
+AL,Alabama,South,4
+AP,Armed Forces Pacific,Military,5
+AR,Arkansas,South,6
+AS,American Samoa,Territory,7
+AZ,Arizona,West,8
+CA,California,West,9
+CO,Colorado,West,10
+CT,Connecticut,Northeast,11
+DC,District of Columbia,South,12
+DE,Delaware,South,13
+FL,Florida,South,14
+FM,Federated States of Micronesia,Freely Associated,15
+GA,Georgia,South,16
+GU,Guam,Territory,17
+HI,Hawaii,West,18
+IA,Iowa,Midwest,19
+ID,Idaho,West,20
+IL,Illinois,Midwest,21
+IN,Indiana,Midwest,22
+KS,Kansas,Midwest,23
+KY,Kentucky,South,24
+LA,Louisiana,South,25
+MA,Massachusetts,Northeast,26
+MD,Maryland,South,27
+ME,Maine,Northeast,28
+MH,Marshall Islands,Freely Associated,29
+MI,Michigan,Midwest,30
+MN,Minnesota,Midwest,31
+MO,Missouri,Midwest,32
+MP,Northern Mariana Islands,Territory,33
+MS,Mississippi,South,34
+MT,Montana,West,35
+NC,North Carolina,South,36
+ND,North Dakota,Midwest,37
+NE,Nebraska,Midwest,38
+NH,New Hampshire,Northeast,39
+NJ,New Jersey,Northeast,40
+NM,New Mexico,West,41
+NV,Nevada,West,42
+NY,New York,Northeast,43
+OH,Ohio,Midwest,44
+OK,Oklahoma,South,45
+OR,Oregon,West,46
+PA,Pennsylvania,Northeast,47
+PR,Puerto Rico,Territory,48
+PW,Palau,Freely Associated,49
+RI,Rhode Island,Northeast,50
+SC,South Carolina,South,51
+SD,South Dakota,Midwest,52
+TN,Tennessee,South,53
+TX,Texas,South,54
+UT,Utah,West,55
+Unknown,Unknown,Unknown,56
+VA,Virginia,South,57
+VI,U.S. Virgin Islands,Territory,58
+VT,Vermont,Northeast,59
+WA,Washington,West,60
+WI,Wisconsin,Midwest,61
+WV,West Virginia,South,62
+WY,Wyoming,West,63

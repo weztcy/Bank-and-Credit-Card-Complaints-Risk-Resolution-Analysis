@@ -1,0 +1,16 @@
+relationship 1075f882-7b39-4384-9762-c12d299485c2
+	fromColumn: fact_complaints.date_key
+	toColumn: dim_date.date_key
+
+relationship 7c3239a5-c2ca-4b0b-830d-36af2daac5ba
+	fromColumn: fact_complaints.company_key
+	toColumn: dim_company.company_key
+
+relationship d68ffbae-83a6-453c-9cab-a3b5e63b3a75
+	fromColumn: fact_complaints.issue_key
+	toColumn: dim_issue.issue_key
+
+relationship 28ea920b-58c2-4cc8-be03-eaf933a0ee96
+	fromColumn: fact_complaints.geo_key
+	toColumn: dim_geography.geo_key
+

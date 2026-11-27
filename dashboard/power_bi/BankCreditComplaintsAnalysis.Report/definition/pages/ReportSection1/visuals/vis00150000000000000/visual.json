@@ -1,0 +1,274 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "vis00150000000000000",
+  "position": {
+    "x": 1324,
+    "y": 648,
+    "z": 4002,
+    "height": 416,
+    "width": 580,
+    "tabOrder": 4002
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "1. Resolusi Berbasis Relief Menekan Sengketa >50%: ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "9pt",
+                      "fontWeight": "bold",
+                      "color": "#10B981"
+                    }
+                  },
+                  {
+                    "value": "Monetary Relief mencatat Dispute Rate 10,44% & Non-Monetary 12,86%, jauh lebih rendah dari Explanation Only (25,00%; p < 0,0001). Ketepatan waktu (Timely) saja tidak menekan sengketa (p = 0,3424).",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "9pt",
+                      "color": "#CBD5E1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "2. Konsentrasi Pareto & Anomali SLA Institusi: ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "9pt",
+                      "fontWeight": "bold",
+                      "color": "#38BDF8"
+                    }
+                  },
+                  {
+                    "value": "Top 5 menguasai 55,50% & Top 15 sebesar 82,26% dari 665 institusi. Wells Fargo mencatat Timely Rate terendah (89,46%; 57,2% total keterlambatan nasional). Amex (29,29%) & JPMorgan Chase (24,49%) mencatat Dispute Rate tertinggi.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "9pt",
+                      "color": "#CBD5E1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "3. Pola Produk, Isu & Kanal Digital: ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "9pt",
+                      "fontWeight": "bold",
+                      "color": "#F59E0B"
+                    }
+                  },
+                  {
+                    "value": "Volume melonjak +62,0% (2013–2016) dengan puncak Sep–Okt 2016. Isu Late Fee (61,33% relief; 14,36% dispute) & Low Funds (46,06% relief) kontras dengan Credit Determination (15,50% relief; 23,60% dispute). Kanal Web (58,2%) bersengketa 23,05% vs Referral 16,62%.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "9pt",
+                      "color": "#CBD5E1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "4. Rekomendasi Aksi Prioritas: ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "9pt",
+                      "fontWeight": "bold",
+                      "color": "#10B981"
+                    }
+                  },
+                  {
+                    "value": "(a) Audit eskalasi & kapasitas SLA pada lonjakan musiman Sep–Okt khususnya institusi dengan Timely <95%; (b) Perluas kebijakan early fee/non-monetary relief pada isu berulang; (c) Perkuat kualitas respons substansial pada kanal Web & segmen CD/Credit Determination.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "9pt",
+                      "color": "#CBD5E1"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "5. Batasan Data & Catatan Metodologi: ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "9pt",
+                      "fontWeight": "bold",
+                      "color": "#FB7185"
+                    }
+                  },
+                  {
+                    "value": "Temuan bersifat asosiatif observasional (bukan kausal). Tahun 2011 (Des) & 2017 (Jan–Apr) bersifat parsial; 64,7% status sengketa 2017 kosong sehingga Dispute Rate 2017 (42,13%) tidak representatif. Tidak tersedia data nominal kerugian USD.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "9pt",
+                      "color": "#CBD5E1"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#111827'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1E293B'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Temuan Kunci, Rekomendasi & Batasan Data'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2E8F0'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI'"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'left'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

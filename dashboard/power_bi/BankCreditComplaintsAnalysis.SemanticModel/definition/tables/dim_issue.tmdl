@@ -1,0 +1,39 @@
+table dim_issue
+	lineageTag: ba6bf6b8-2cb8-4904-8770-5fe51dab021a
+
+	column product
+		dataType: string
+		lineageTag: 195ababc-ef81-49a4-8a5c-211db0a63400
+		summarizeBy: none
+		sourceColumn: product
+
+	column issue
+		dataType: string
+		lineageTag: 064b3914-ae5b-4798-946e-64eeea6bda1d
+		summarizeBy: none
+		sourceColumn: issue
+
+	column issue_theme
+		dataType: string
+		lineageTag: c7a4f25d-fe5c-4ca5-aa2c-9168de9fe0d7
+		summarizeBy: none
+		sourceColumn: issue_theme
+
+	column issue_key
+		dataType: int64
+		isKey
+		formatString: 0
+		lineageTag: 17dfbde2-12ae-4eac-bb14-e05539edbe2a
+		summarizeBy: none
+		sourceColumn: issue_key
+
+	partition dim_issue = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("c:\Users\Dimas\Documents\Business_Intelligence_Datasets\03. Power BI\14_bank-and-credit-card-complaints\dataset\star_schema\dim_issue.csv"), [Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{"product", type text}, {"issue", type text}, {"issue_theme", type text}, {"issue_key", Int64.Type}}, "en-US")
+				in
+				    ChangedTypes
+

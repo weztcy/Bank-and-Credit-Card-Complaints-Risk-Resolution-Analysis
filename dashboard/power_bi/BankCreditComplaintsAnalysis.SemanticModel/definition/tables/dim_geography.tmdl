@@ -1,0 +1,39 @@
+table dim_geography
+	lineageTag: f427836b-7b47-4610-aa12-0b7ff451509b
+
+	column state_clean
+		dataType: string
+		lineageTag: 2bf6766b-689c-419c-8097-903ca1fa2a0c
+		summarizeBy: none
+		sourceColumn: state_clean
+
+	column state_name
+		dataType: string
+		lineageTag: 0a7060dd-a63d-4d45-a7fb-b958b28c0ae3
+		summarizeBy: none
+		sourceColumn: state_name
+
+	column region
+		dataType: string
+		lineageTag: 4e4d8da3-847d-43a7-a644-22b2cc8c2bf0
+		summarizeBy: none
+		sourceColumn: region
+
+	column geo_key
+		dataType: int64
+		isKey
+		formatString: 0
+		lineageTag: 830e2221-d97d-48ce-a2a4-c793d7830967
+		summarizeBy: none
+		sourceColumn: geo_key
+
+	partition dim_geography = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("c:\Users\Dimas\Documents\Business_Intelligence_Datasets\03. Power BI\14_bank-and-credit-card-complaints\dataset\star_schema\dim_geography.csv"), [Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{"state_clean", type text}, {"state_name", type text}, {"region", type text}, {"geo_key", Int64.Type}}, "en-US")
+				in
+				    ChangedTypes
+

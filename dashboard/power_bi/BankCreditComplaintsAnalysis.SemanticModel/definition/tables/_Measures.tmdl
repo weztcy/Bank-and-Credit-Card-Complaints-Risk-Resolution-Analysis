@@ -1,0 +1,88 @@
+table _Measures
+	lineageTag: e2d0ef4b-1298-4251-8ed0-641561567814
+
+	measure 'Total Complaints' = COUNTROWS(fact_complaints)
+		formatString: #,0
+		lineageTag: 950cc194-6757-4eed-95c2-d0bf362536a0
+
+	measure 'Bank Complaints' = CALCULATE([Total Complaints], dim_issue[product] = "Bank account or service")
+		formatString: #,0
+		lineageTag: 5d263a62-dd84-4df8-ad4e-04b160b5fb96
+
+	measure 'Credit Card Complaints' = CALCULATE([Total Complaints], dim_issue[product] = "Credit card")
+		formatString: #,0
+		lineageTag: 5c6ae97a-14c1-4473-8fbb-ab6cb423d6c7
+
+	measure 'Timely Response Rate' = DIVIDE(SUM(fact_complaints[is_timely]), [Total Complaints], 0)
+		formatString: 0.00%
+		lineageTag: db20eb45-9b3c-40e0-8da1-018386abefb2
+
+	measure 'Known Dispute Cases' = CALCULATE([Total Complaints], fact_complaints[is_disputed_known] = TRUE())
+		formatString: #,0
+		lineageTag: a870261b-da1e-4141-befb-3f11cf9dadb7
+
+	measure 'Disputed Cases' = CALCULATE(SUM(fact_complaints[is_disputed_int]), fact_complaints[is_disputed_known] = TRUE())
+		formatString: #,0
+		lineageTag: e1c16a68-c423-4816-bb55-1a1942bef810
+
+	measure 'Consumer Dispute Rate' = DIVIDE([Disputed Cases], [Known Dispute Cases])
+		formatString: 0.00%
+		lineageTag: a32c5857-42c0-49fe-970c-794c7097c2bc
+
+	measure 'Relief Rate' = DIVIDE(SUM(fact_complaints[is_relief_granted]), [Total Complaints], 0)
+		formatString: 0.00%
+		lineageTag: 69a6c432-b78e-4c7e-b4ac-43f2fefd4e6c
+
+	measure 'Monetary Relief Rate' = DIVIDE(SUM(fact_complaints[is_monetary_relief]), [Total Complaints], 0)
+		formatString: 0.00%
+		lineageTag: 6989fad4-fda3-4e71-a35e-a23b508c3f60
+
+	measure 'Avg Dispatch Lag' = AVERAGE(fact_complaints[dispatch_lag_days])
+		formatString: 0.00
+		lineageTag: fc365d12-ca62-44ee-857b-edf10cdff638
+
+	measure 'Share of Complaints' = DIVIDE([Total Complaints], CALCULATE([Total Complaints], ALLSELECTED(fact_complaints)), 0)
+		formatString: 0.00%
+		lineageTag: 37b559f1-b76f-43e3-8e78-3ae26ba4b420
+
+	measure 'Top 10 Filter' =
+			VAR CurRank = RANKX(ALLSELECTED(dim_company[company]), [Total Complaints], , DESC, DENSE)
+			RETURN IF(ISINSCOPE(dim_company[company]), IF(CurRank <= 10, 1, 0), 1)
+		formatString: 0
+		lineageTag: 269455b1-aaa1-42ed-99c2-cfc168cf1f63
+
+	measure 'Top 10 Complaints' = IF([Top 10 Filter] = 1, [Total Complaints], BLANK())
+		formatString: #,0
+		lineageTag: 33cd7e32-7be4-4156-ab5d-96a179d7f225
+
+	measure 'Top 10 Share Pct' = IF([Top 10 Filter] = 1, DIVIDE([Total Complaints], CALCULATE([Total Complaints], ALL(dim_company)), 0), BLANK())
+		formatString: 0.00%
+		lineageTag: 4908761f-478d-4fb9-802f-3b365e29e843
+
+	measure 'Top 10 Timely Rate' = IF([Top 10 Filter] = 1, [Timely Response Rate], BLANK())
+		formatString: 0.00%
+		lineageTag: 1d75cb5d-f110-43db-97dc-4fef47a428d5
+
+	measure 'Top 10 Relief Rate' = IF([Top 10 Filter] = 1, [Relief Rate], BLANK())
+		formatString: 0.00%
+		lineageTag: c4eb1949-57e8-445b-8d25-1acf10924133
+
+	measure 'Top 10 Dispute Rate' = IF([Top 10 Filter] = 1, [Consumer Dispute Rate], BLANK())
+		formatString: 0.00%
+		lineageTag: edd37268-efae-48f5-a623-683f23eaffa4
+
+	column Dummy
+		dataType: int64
+		isHidden
+		lineageTag: 3cf982c7-048c-4d0b-9a63-375635dfc077
+		summarizeBy: none
+		sourceColumn: Dummy
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Dummy = Int64.Type], {})
+				in
+				    Source
+

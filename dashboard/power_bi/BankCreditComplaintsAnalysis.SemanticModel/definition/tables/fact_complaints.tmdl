@@ -1,0 +1,212 @@
+table fact_complaints
+	lineageTag: c4b521ba-1959-4d50-ac7f-d106858b63c1
+
+	column complaint_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 455d1c92-26b1-4d8e-942c-dbb7b86cf033
+		summarizeBy: none
+		sourceColumn: complaint_id
+
+	column date_key
+		dataType: string
+		lineageTag: 7a99ffe9-e330-48bc-b272-522d668487e2
+		summarizeBy: none
+		sourceColumn: date_key
+
+	column company_key
+		dataType: int64
+		formatString: 0
+		lineageTag: b7516bde-3de5-4e68-9b0c-102a92cd5147
+		summarizeBy: none
+		sourceColumn: company_key
+
+	column issue_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 7c52df33-a54d-4810-b468-b8327060f8c8
+		summarizeBy: none
+		sourceColumn: issue_key
+
+	column geo_key
+		dataType: int64
+		formatString: 0
+		lineageTag: cd3e3d04-a042-44f5-aa8f-65d366bd5410
+		summarizeBy: none
+		sourceColumn: geo_key
+
+	column product
+		dataType: string
+		lineageTag: 8f614771-c910-44ea-975d-8ffdabe35ef0
+		summarizeBy: none
+		sourceColumn: product
+
+	column sub_product_clean
+		dataType: string
+		lineageTag: b2daed54-24a9-476a-84b5-f737ef3f453e
+		summarizeBy: none
+		sourceColumn: sub_product_clean
+
+	column submitted_via_clean
+		dataType: string
+		lineageTag: 990b2a8f-8f29-4118-9ef6-f9c1e98f7764
+		summarizeBy: none
+		sourceColumn: submitted_via_clean
+
+	column tags_clean
+		dataType: string
+		lineageTag: d0bee115-4b46-457d-b819-49322b5beb6b
+		summarizeBy: none
+		sourceColumn: tags_clean
+
+	column is_older_american
+		dataType: boolean
+		lineageTag: 1f0cf125-78d4-4a32-be4a-a04166436065
+		summarizeBy: none
+		sourceColumn: is_older_american
+
+	column is_servicemember
+		dataType: boolean
+		lineageTag: 7e776071-025c-447b-8749-4afa9a1c10e0
+		summarizeBy: none
+		sourceColumn: is_servicemember
+
+	column consent_clean
+		dataType: string
+		lineageTag: 25899018-324a-49d8-8c19-489d1c1748ed
+		summarizeBy: none
+		sourceColumn: consent_clean
+
+	column has_narrative
+		dataType: boolean
+		lineageTag: 08670576-d2b9-4a46-a1c1-c06f842387ff
+		summarizeBy: none
+		sourceColumn: has_narrative
+
+	column narrative_char_len
+		dataType: int64
+		formatString: 0
+		lineageTag: 56795c45-3e39-47ac-a90d-6a865f1b83bd
+		summarizeBy: none
+		sourceColumn: narrative_char_len
+
+	column narrative_word_count
+		dataType: int64
+		formatString: 0
+		lineageTag: 9ed70d40-70e1-40e7-adf8-0b587f3f532b
+		summarizeBy: none
+		sourceColumn: narrative_word_count
+
+	column public_response_group
+		dataType: string
+		lineageTag: c35ee527-8e33-47be-b891-e9f7f2074eb5
+		summarizeBy: none
+		sourceColumn: public_response_group
+
+	column company_response_to_consumer
+		dataType: string
+		lineageTag: 2a4311cf-cd63-4457-adec-d25c5d0d1cba
+		summarizeBy: none
+		sourceColumn: company_response_to_consumer
+
+	column response_category
+		dataType: string
+		lineageTag: f45b5f21-be08-4973-9917-144514a98863
+		summarizeBy: none
+		sourceColumn: response_category
+
+	column timely_response
+		dataType: boolean
+		lineageTag: 8ff832fe-d61d-4778-a292-bf394e23a710
+		summarizeBy: none
+		sourceColumn: timely_response
+
+	column is_timely
+		dataType: int64
+		formatString: 0
+		lineageTag: befc35f1-ecd8-4550-877c-767db42c6a2d
+		summarizeBy: none
+		sourceColumn: is_timely
+
+	column dispute_status
+		dataType: string
+		lineageTag: 713e1c6c-ae44-43d6-b691-647b9191ab17
+		summarizeBy: none
+		sourceColumn: dispute_status
+
+	column is_disputed_known
+		dataType: boolean
+		lineageTag: 7532326f-178d-493b-861e-b9ae68aafcdd
+		summarizeBy: none
+		sourceColumn: is_disputed_known
+
+	column is_disputed_int
+		dataType: double
+		formatString: 0
+		lineageTag: de5912dc-2a77-4cad-9d1d-b6efc01d9dc2
+		summarizeBy: none
+		sourceColumn: is_disputed_int
+
+	column is_relief_granted
+		dataType: int64
+		formatString: 0
+		lineageTag: ef678c9d-3029-44ff-bcc9-27fa7f19cc71
+		summarizeBy: none
+		sourceColumn: is_relief_granted
+
+	column is_monetary_relief
+		dataType: int64
+		formatString: 0
+		lineageTag: eda0f079-91e6-487f-820f-072112acbfae
+		summarizeBy: none
+		sourceColumn: is_monetary_relief
+
+	column is_nonmonetary_relief
+		dataType: int64
+		formatString: 0
+		lineageTag: 3705873f-1198-4a54-aa59-03e9582ea888
+		summarizeBy: none
+		sourceColumn: is_nonmonetary_relief
+
+	column raw_dispatch_lag_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 562ee2a7-1257-4558-8be3-d72f6b37bfaf
+		summarizeBy: none
+		sourceColumn: raw_dispatch_lag_days
+
+	column dispatch_lag_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 852d2a6d-d74a-4be1-9426-1838e25179a6
+		summarizeBy: none
+		sourceColumn: dispatch_lag_days
+
+	column is_negative_lag
+		dataType: boolean
+		lineageTag: a2969d9c-6b14-478b-b6c8-28aa80b6be12
+		summarizeBy: none
+		sourceColumn: is_negative_lag
+
+	column is_lag_iqr_outlier
+		dataType: boolean
+		lineageTag: 35b6cc43-b963-40a8-a2e6-7e8cc03ac7e6
+		summarizeBy: none
+		sourceColumn: is_lag_iqr_outlier
+
+	column lag_bucket
+		dataType: string
+		lineageTag: abbcb49b-08ff-48ab-b438-2d4cf3fefc15
+		summarizeBy: none
+		sourceColumn: lag_bucket
+
+	partition fact_complaints = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("c:\Users\Dimas\Documents\Business_Intelligence_Datasets\03. Power BI\14_bank-and-credit-card-complaints\dataset\star_schema\fact_complaints.csv"), [Delimiter=",", Columns=31, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{"complaint_id", Int64.Type}, {"date_key", type text}, {"company_key", Int64.Type}, {"issue_key", Int64.Type}, {"geo_key", Int64.Type}, {"product", type text}, {"sub_product_clean", type text}, {"submitted_via_clean", type text}, {"tags_clean", type text}, {"is_older_american", type logical}, {"is_servicemember", type logical}, {"consent_clean", type text}, {"has_narrative", type logical}, {"narrative_char_len", Int64.Type}, {"narrative_word_count", Int64.Type}, {"public_response_group", type text}, {"company_response_to_consumer", type text}, {"response_category", type text}, {"timely_response", type logical}, {"is_timely", Int64.Type}, {"dispute_status", type text}, {"is_disputed_known", type logical}, {"is_disputed_int", type number}, {"is_relief_granted", Int64.Type}, {"is_monetary_relief", Int64.Type}, {"is_nonmonetary_relief", Int64.Type}, {"raw_dispatch_lag_days", Int64.Type}, {"dispatch_lag_days", Int64.Type}, {"is_negative_lag", type logical}, {"is_lag_iqr_outlier", type logical}, {"lag_bucket", type text}}, "en-US")
+				in
+				    ChangedTypes
+
