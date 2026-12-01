@@ -31,7 +31,7 @@ Key analytical objectives and business questions addressed by this study include
 
 ## Dataset & Data Sources
 
-The raw source data originates from two disjoint Consumer Financial Protection Bureau (CFPB) complaint CSV extracts sharing an identical 18-column schema (`0` overlapping `complaint_id` values). Python scripts transform these raw files into a unified analytical dataset and a five-table Star Schema stored under `dataset/star_schema/`. Note that `dataset/complaints_cleaned_analytical.csv` (`73.87 MB`) is generated locally by `script/02_clean_and_transform.py` and excluded from Git tracking via `.gitignore`.
+The raw source data originates from two disjoint Consumer Financial Protection Bureau (CFPB) complaint CSV extracts sharing an identical 18-column schema (`0` overlapping `complaint_id` values). Python scripts transform these raw files into a unified analytical dataset and a five-table Star Schema stored under `dataset/star_schema/`. Note that `dataset/complaints_cleaned_analytical.csv` (`73.87 MB`) is generated locally by `scripts/02_clean_and_transform.py` and excluded from Git tracking via `.gitignore`.
 
 | Dataset | Source | Period | Rows | Columns | Format |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -74,7 +74,7 @@ All ten standard analytical stages were executed sequentially, reconciling Pytho
 
 ## Data Cleaning
 
-Data cleaning is implemented deterministically in [script/02_clean_and_transform.py](script/02_clean_and_transform.py) based on quality diagnostics from [script/01_data_profiling.py](script/01_data_profiling.py). All 172,529 rows are preserved (`0` records dropped, as `complaint_id` is 100% unique and 563 attribute-identical records carry distinct official ticket IDs), while structural nulls and timestamp anomalies are explicitly flagged rather than silently coerced.
+Data cleaning is implemented deterministically in [scripts/02_clean_and_transform.py](scripts/02_clean_and_transform.py) based on quality diagnostics from [scripts/01_data_profiling.py](scripts/01_data_profiling.py). All 172,529 rows are preserved (`0` records dropped, as `complaint_id` is 100% unique and 563 attribute-identical records carry distinct official ticket IDs), while structural nulls and timestamp anomalies are explicitly flagged rather than silently coerced.
 
 | Issue Identified | Affected Field | Affected Rows | Cleaning Action |
 | :--- | :--- | ---: | :--- |
@@ -90,7 +90,7 @@ Data cleaning is implemented deterministically in [script/02_clean_and_transform
 2. Strip leading/trailing whitespace across categorical columns and parse ISO `YYYY-MM-DD` date strings.
 3. Apply explicit missing-value labels (`Unknown`, `Untagged`, `Not Recorded`, `No Public Response`) without imputing missing dispute flags to `False`.
 4. Normalize ZIP formats, clamp negative `-1` day dispatch lags with audit flags, and extract narrative length metadata.
-5. Validate row-count conservation (`172,529` input = `172,529` output) and zero orphan keys via [script/04_validate_reconciliation.py](script/04_validate_reconciliation.py).
+5. Validate row-count conservation (`172,529` input = `172,529` output) and zero orphan keys via [scripts/04_validate_reconciliation.py](scripts/04_validate_reconciliation.py).
 
 ## Data Transformation & Preparation
 
@@ -112,7 +112,7 @@ To optimize Power BI VertiPaq compression and prevent ambiguous filter propagati
 
 ## Statistical Analysis
 
-Because the dataset is observational and large ($n > 164\text{K}$), [script/03_eda_and_analysis.py](script/03_eda_and_analysis.py) pairs non-parametric hypothesis tests with Cramér's $V$ effect sizes to distinguish practical behavioral drivers from pure sample-size significance.
+Because the dataset is observational and large ($n > 164\text{K}$), [scripts/03_eda_and_analysis.py](scripts/03_eda_and_analysis.py) pairs non-parametric hypothesis tests with Cramér's $V$ effect sizes to distinguish practical behavioral drivers from pure sample-size significance.
 
 | Hypothesis Test | Variables Tested | Sample ($n$) | Test Statistic | $p$-value | Effect Size ($V$ / $\rho$) | Analytical Interpretation |
 | :--- | :--- | ---: | :--- | :--- | :--- | :--- |
@@ -126,7 +126,7 @@ Because the dataset is observational and large ($n > 164\text{K}$), [script/03_e
 | Spearman Rank | `dispatch_lag_days` vs. `is_timely` | 172,529 | — | $0.809$ | $\rho = -0.0006$ | Near-zero correlation; SLA clock starts upon company receipt rather than regulator intake |
 
 ```python
-# Verified contingency & effect-size routine from script/03_eda_and_analysis.py
+# Verified contingency & effect-size routine from scripts/03_eda_and_analysis.py
 def chi2_2x2_or_contingency(ct: pd.DataFrame) -> dict:
     chi2, p, dof, _ = stats.chi2_contingency(ct)
     n = ct.to_numpy().sum()
@@ -175,9 +175,9 @@ flowchart LR
 ```
 
 1. **Raw Ingestion:** Load `bank_account_or_service_complaints.csv` and `credit_card_complaints.csv` in Python with zero mutation to source files.
-2. **Quality Profiling:** Execute `script/01_data_profiling.py` to audit completeness, duplicate `complaint_id` overlap (`0`), date lag anomalies, and ZIP formatting.
-3. **Cleaning & Star Schema Build:** Execute `script/02_clean_and_transform.py` to output `complaints_cleaned_analytical.csv` and the five relational tables inside `dataset/star_schema/`.
-4. **Reconciliation Gate:** Execute `script/04_validate_reconciliation.py` to assert exact row-count parity (`172,529`) and zero orphan foreign keys before Power BI refresh.
+2. **Quality Profiling:** Execute `scripts/01_data_profiling.py` to audit completeness, duplicate `complaint_id` overlap (`0`), date lag anomalies, and ZIP formatting.
+3. **Cleaning & Star Schema Build:** Execute `scripts/02_clean_and_transform.py` to output `complaints_cleaned_analytical.csv` and the five relational tables inside `dataset/star_schema/`.
+4. **Reconciliation Gate:** Execute `scripts/04_validate_reconciliation.py` to assert exact row-count parity (`172,529`) and zero orphan foreign keys before Power BI refresh.
 5. **Semantic Modeling & Visualization:** Load Star Schema tables into `BankCreditComplaintsAnalysis.pbip`, evaluate 17 DAX measures in `_Measures.tmdl`, and render the interactive dashboard.
 
 ## Dashboard
@@ -350,10 +350,10 @@ To reproduce the data profiling, Star Schema build, statistical tests, and Power
    ```
 3. **Run the four Python pipeline scripts sequentially to regenerate cleaned outputs, run statistical tests, and verify 100% reconciliation:**
    ```bash
-   python script/01_data_profiling.py
-   python script/02_clean_and_transform.py
-   python script/03_eda_and_analysis.py
-   python script/04_validate_reconciliation.py
+   python scripts/01_data_profiling.py
+   python scripts/02_clean_and_transform.py
+   python scripts/03_eda_and_analysis.py
+   python scripts/04_validate_reconciliation.py
    ```
 4. **Open and refresh the Power BI Project:**
    - Launch **Microsoft Power BI Desktop** and open [dashboard/power_bi/BankCreditComplaintsAnalysis.pbip](dashboard/power_bi/BankCreditComplaintsAnalysis.pbip).
@@ -366,7 +366,7 @@ Contributions, issue reports, and analytical enhancements are welcome. Please fo
 1. Fork the repository.
 2. Create a feature or fix branch (`git checkout -b feature/your-improvement`).
 3. Make your changes to scripts, documentation, or Power BI definitions.
-4. Validate data integrity and KPI reconciliation by running `python script/04_validate_reconciliation.py`.
+4. Validate data integrity and KPI reconciliation by running `python scripts/04_validate_reconciliation.py`.
 5. Commit and push your branch to your fork.
 6. Open a pull request with a clear summary of the changes and verification results.
 
